@@ -1,25 +1,140 @@
 {
-  "updated_at": "2026-12-06T01:28:16.604Z",
-  "total": 240,
+  "updated_at": "2026-12-06T09:50:16.079Z",
+  "total": 280,
   "new_count": 40,
   "ai_success": 0,
   "ai_fallback": 40,
   "global": {
     "score": 42,
-    "totalArticles": 240,
+    "totalArticles": 280,
     "categories": {
-      "disaster": 5,
-      "war": 37,
-      "politics": 179,
+      "politics": 208,
+      "culture": 7,
+      "war": 44,
+      "disaster": 7,
+      "crisis": 5,
       "economy": 5,
-      "crisis": 4,
-      "culture": 6,
       "sports": 2,
       "health": 1,
       "positive": 1
     }
   },
   "countries": {
+    "GB": {
+      "score": 50,
+      "articleCount": 1,
+      "categories": {
+        "politics": 1
+      }
+    },
+    "RU": {
+      "score": 15,
+      "articleCount": 12,
+      "categories": {
+        "politics": 8,
+        "war": 2,
+        "disaster": 2
+      }
+    },
+    "PS": {
+      "score": 42,
+      "articleCount": 8,
+      "categories": {
+        "politics": 6,
+        "crisis": 1,
+        "war": 1
+      }
+    },
+    "UA": {
+      "score": 40,
+      "articleCount": 10,
+      "categories": {
+        "politics": 7,
+        "war": 2,
+        "crisis": 1
+      }
+    },
+    "DE": {
+      "score": 32,
+      "articleCount": 6,
+      "categories": {
+        "politics": 5,
+        "disaster": 1
+      }
+    },
+    "IT": {
+      "score": 58,
+      "articleCount": 2,
+      "categories": {
+        "politics": 1,
+        "culture": 1
+      }
+    },
+    "IL": {
+      "score": 50,
+      "articleCount": 7,
+      "categories": {
+        "politics": 6,
+        "war": 1
+      }
+    },
+    "US": {
+      "score": 27,
+      "articleCount": 10,
+      "categories": {
+        "war": 3,
+        "politics": 7
+      }
+    },
+    "YE": {
+      "score": 7,
+      "articleCount": 2,
+      "categories": {
+        "war": 1,
+        "politics": 1
+      }
+    },
+    "IQ": {
+      "score": 0,
+      "articleCount": 4,
+      "categories": {
+        "war": 1,
+        "politics": 3
+      }
+    },
+    "IN": {
+      "score": 50,
+      "articleCount": 1,
+      "categories": {
+        "politics": 1
+      }
+    },
+    "QA": {
+      "score": 50,
+      "articleCount": 1,
+      "categories": {
+        "politics": 1
+      }
+    },
+    "LB": {
+      "score": 50,
+      "articleCount": 9,
+      "categories": {
+        "politics": 7,
+        "disaster": 1,
+        "crisis": 1
+      }
+    },
+    "IR": {
+      "score": 31,
+      "articleCount": 9,
+      "categories": {
+        "disaster": 1,
+        "politics": 6,
+        "war": 1,
+        "crisis": 1
+      }
+    },
     "PT": {
       "score": 20,
       "articleCount": 1,
@@ -35,15 +150,6 @@
         "politics": 5
       }
     },
-    "IR": {
-      "score": 50,
-      "articleCount": 8,
-      "categories": {
-        "politics": 6,
-        "war": 1,
-        "crisis": 1
-      }
-    },
     "SD": {
       "score": 50,
       "articleCount": 1,
@@ -56,14 +162,6 @@
       "articleCount": 2,
       "categories": {
         "politics": 2
-      }
-    },
-    "US": {
-      "score": 46,
-      "articleCount": 8,
-      "categories": {
-        "politics": 6,
-        "war": 2
       }
     },
     "AR": {
@@ -81,7 +179,7 @@
       }
     },
     "PK": {
-      "score": 1,
+      "score": 0,
       "articleCount": 8,
       "categories": {
         "war": 7,
@@ -104,37 +202,12 @@
         "war": 1
       }
     },
-    "RU": {
-      "score": 14,
-      "articleCount": 10,
-      "categories": {
-        "war": 1,
-        "politics": 7,
-        "disaster": 2
-      }
-    },
     "SA": {
       "score": 15,
       "articleCount": 8,
       "categories": {
         "politics": 4,
         "war": 4
-      }
-    },
-    "LB": {
-      "score": 50,
-      "articleCount": 8,
-      "categories": {
-        "politics": 6,
-        "disaster": 1,
-        "crisis": 1
-      }
-    },
-    "IT": {
-      "score": 80,
-      "articleCount": 1,
-      "categories": {
-        "culture": 1
       }
     },
     "AE": {
@@ -152,42 +225,11 @@
         "culture": 1
       }
     },
-    "PS": {
-      "score": 50,
-      "articleCount": 3,
-      "categories": {
-        "politics": 2,
-        "war": 1
-      }
-    },
-    "YE": {
-      "score": 50,
-      "articleCount": 1,
-      "categories": {
-        "politics": 1
-      }
-    },
-    "UA": {
-      "score": 17,
-      "articleCount": 9,
-      "categories": {
-        "politics": 6,
-        "war": 2,
-        "crisis": 1
-      }
-    },
     "EE": {
       "score": 0,
       "articleCount": 1,
       "categories": {
         "war": 1
-      }
-    },
-    "DE": {
-      "score": 50,
-      "articleCount": 4,
-      "categories": {
-        "politics": 4
       }
     },
     "OM": {
@@ -196,39 +238,529 @@
       "categories": {
         "politics": 1
       }
-    },
-    "IL": {
-      "score": 50,
-      "articleCount": 4,
-      "categories": {
-        "politics": 3,
-        "war": 1
-      }
-    },
-    "ES": {
-      "score": 50,
-      "articleCount": 1,
-      "categories": {
-        "politics": 1
-      }
-    },
-    "MA": {
-      "score": 50,
-      "articleCount": 2,
-      "categories": {
-        "politics": 2
-      }
-    },
-    "LY": {
-      "score": 50,
-      "articleCount": 3,
-      "categories": {
-        "politics": 2,
-        "disaster": 1
-      }
     }
   },
   "articles": [
+    {
+      "hash": "566bdc1a34d7",
+      "title": "Trump says Cuba ‘will soon be free’ after leaflet plane incident",
+      "summary": "Trump says Cuba ‘will soon be free’ after leaflet plane incident",
+      "link": "<![CDATA[https://rt-english.com/news/649728-trump-cuba-soon-be-free/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
+      "source": "RT",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550615078
+    },
+    {
+      "hash": "1b58f0df3daf",
+      "title": "‘We know very well how much London is influencing this conflict’ – Vincenzo Lorusso (VIDEO)",
+      "summary": "‘We know very well how much London is influencing this conflict’ – Vincenzo Lorusso (VIDEO)",
+      "link": "<![CDATA[https://rt-english.com/news/649730-london-influencing-conflict-vincenzo-lorusso/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
+      "source": "RT",
+      "countryCode": "GB",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550611776
+    },
+    {
+      "hash": "306d325e95c1",
+      "title": "British actions contradict MI6 chief’s Russia assurances – Galloway (VIDEO)",
+      "summary": "British actions contradict MI6 chief’s Russia assurances – Galloway (VIDEO)",
+      "link": "<![CDATA[https://rt-english.com/news/649731-galloway-macron-burnham-call-leak/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
+      "source": "RT",
+      "countryCode": "RU",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550605054
+    },
+    {
+      "hash": "6a32889884a7",
+      "title": "Qué dirá la historia sobre Pedro Sánchez",
+      "summary": "Qué dirá la historia sobre Pedro Sánchez",
+      "link": "https://elpais.com/ideas/2026-12-06/que-dira-la-historia-sobre-pedro-sanchez.html",
+      "source": "El País",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550602842
+    },
+    {
+      "hash": "58618d5a160c",
+      "title": "Última hora de la actualidad política, en directo | Los actos de la Constitución reúnen por primera vez a los líderes políticos tras el 29-N",
+      "summary": "Última hora de la actualidad política, en directo | Los actos de la Constitución reúnen por primera vez a los líderes políticos tras el 29-N",
+      "link": "https://elpais.com/espana/2026-12-06/ultima-hora-de-la-actualidad-politica-en-directo.html",
+      "source": "El País",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550600057
+    },
+    {
+      "hash": "91bcec43c80e",
+      "title": "¿Quién dio la victoria a PP y Vox? Barrios pobres, abstencionistas y fugados de la izquierda",
+      "summary": "¿Quién dio la victoria a PP y Vox? Barrios pobres, abstencionistas y fugados de la izquierda",
+      "link": "https://elpais.com/espana/2026-12-06/quien-dio-la-victoria-a-pp-y-vox-barrios-pobres-abstencionistas-y-fugas-de-la-izquierda.html",
+      "source": "El País",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550593721
+    },
+    {
+      "hash": "77b8b3832275",
+      "title": "Les enseignants « Kleenex bac + 8 », vacataires à l’université : « On finit par penser qu’il est normal d’être sous le seuil de pauvreté »",
+      "summary": "Les enseignants « Kleenex bac + 8 », vacataires à l’université : « On finit par penser qu’il est normal d’être sous le seuil de pauvreté »",
+      "link": "https://www.lemonde.fr/campus/article/2026/12/06/les-enseignants-kleenex-bac-8-vacataires-a-l-universite-on-finit-par-penser-qu-il-est-normal-d-etre-sous-le-seuil-de-pauvrete_6818774_4401467.html",
+      "source": "Le Monde",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550591021
+    },
+    {
+      "hash": "316f19290e86",
+      "title": "Giorgia Meloni de retour à Atreju, la fête de son parti devenue un rendez-vous de l’internationale réactionnaire",
+      "summary": "Giorgia Meloni de retour à Atreju, la fête de son parti devenue un rendez-vous de l’internationale réactionnaire",
+      "link": "https://www.lemonde.fr/international/article/2026/12/06/giorgia-meloni-de-retour-a-atreju-la-fete-de-son-parti-devenue-un-rendez-vous-de-l-internationale-reactionnaire_6818767_3210.html",
+      "source": "Le Monde",
+      "countryCode": null,
+      "category": "culture",
+      "sentiment": "positive",
+      "mood": "joy",
+      "impact": 35,
+      "timestamp": 1796550588031
+    },
+    {
+      "hash": "1ca948dbcc4a",
+      "title": "Présidentielle 2027 : Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel",
+      "summary": "Présidentielle 2027 : Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel",
+      "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html",
+      "source": "Le Monde",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550585144
+    },
+    {
+      "hash": "a14c6e4f9bb0",
+      "title": "Israel says its forces killed head of Hamas' military wing in Gaza",
+      "summary": "Israel says its forces killed head of Hamas' military wing in Gaza",
+      "link": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+      "source": "Euronews English",
+      "countryCode": "PS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550581218
+    },
+    {
+      "hash": "dcddb2651279",
+      "title": "Rivers and lakes may be overlooked reservoirs of antibiotic resistance, study warns",
+      "summary": "Rivers and lakes may be overlooked reservoirs of antibiotic resistance, study warns",
+      "link": "https://www.euronews.com/2026/12/06/rivers-and-lakes-may-be-overlooked-reservoirs-of-antibiotic-resistance-study-warns",
+      "source": "Euronews English",
+      "countryCode": null,
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1796550578070
+    },
+    {
+      "hash": "6046ae7cc29f",
+      "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
+      "summary": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
+      "link": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+      "source": "Euronews English",
+      "countryCode": "UA",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550575492
+    },
+    {
+      "hash": "0282bcae31d3",
+      "title": "Germany is desperately seeking its fighter jet of the future",
+      "summary": "Germany is desperately seeking its fighter jet of the future",
+      "link": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "countryCode": "DE",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550572585
+    },
+    {
+      "hash": "e253ef3a777e",
+      "title": "Less sex, fewer children: How technology is changing our sexuality",
+      "summary": "Less sex, fewer children: How technology is changing our sexuality",
+      "link": "https://www.dw.com/en/less-sex-fewer-children-how-technology-is-changing-our-sexuality/a-80123709?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550569938
+    },
+    {
+      "hash": "6c98d3f03b6c",
+      "title": "Search resumes for missing MH370 plane, families say",
+      "summary": "Search resumes for missing MH370 plane, families say",
+      "link": "https://www.dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550567118
+    },
+    {
+      "hash": "25b422814b54",
+      "title": "Middle East live: Israel says it killed Hamas military chief in Gaza strike",
+      "summary": "Middle East live: Israel says it killed Hamas military chief in Gaza strike",
+      "link": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+      "source": "France24 English",
+      "countryCode": "PS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550564326
+    },
+    {
+      "hash": "ed8c12e877a4",
+      "title": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
+      "summary": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
+      "link": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
+      "source": "France24 English",
+      "countryCode": "IT",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550561030
+    },
+    {
+      "hash": "476f3b7b28e0",
+      "title": "Israel's Eisenkot races to form government as Sunday deadline looms",
+      "summary": "Israel's Eisenkot races to form government as Sunday deadline looms",
+      "link": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+      "source": "France24 English",
+      "countryCode": "IL",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1796550558181
+    },
+    {
+      "hash": "99b192b12c15",
+      "title": "Eight hostages among 16 killed after gold mine attack",
+      "summary": "Eight hostages among 16 killed after gold mine attack",
+      "link": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
+      "source": "Sky News",
+      "countryCode": null,
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1796550555579
+    },
+    {
+      "hash": "289328c53042",
+      "title": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+      "summary": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+      "link": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+      "source": "Sky News",
+      "countryCode": "US",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1796550553063
+    },
+    {
+      "hash": "3264bdbf97ae",
+      "title": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
+      "summary": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
+      "link": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
+      "source": "Sky News",
+      "countryCode": "RU",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1796550550501
+    },
+    {
+      "hash": "f084490b57b9",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "summary": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC World",
+      "countryCode": "PS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550547401
+    },
+    {
+      "hash": "66e39026a6df",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "summary": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC World",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550544563
+    },
+    {
+      "hash": "febedd50d3e6",
+      "title": "إسرائيل: اعتقال 6 بينهم جندي للاشتباه في تجسسهم لصالح إيران",
+      "summary": "إسرائيل: اعتقال 6 بينهم جندي للاشتباه في تجسسهم لصالح إيران",
+      "link": "https://aawsat.com/node/5349623",
+      "source": "الشرق الأوسط",
+      "countryCode": "IL",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550541840
+    },
+    {
+      "hash": "549d2af9bcfc",
+      "title": "ماريسكا رغم التعثر أمام برينتفورد: مانشستر سيتي يسير في الاتجاه الصحيح",
+      "summary": "ماريسكا رغم التعثر أمام برينتفورد: مانشستر سيتي يسير في الاتجاه الصحيح",
+      "link": "https://aawsat.com/node/5349629",
+      "source": "الشرق الأوسط",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550538948
+    },
+    {
+      "hash": "b04ffc8691ac",
+      "title": "ارتفاع درجات الحرارة في الصيف قد يزيد معدلات السمنة",
+      "summary": "ارتفاع درجات الحرارة في الصيف قد يزيد معدلات السمنة",
+      "link": "https://aawsat.com/node/5349631",
+      "source": "الشرق الأوسط",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550536255
+    },
+    {
+      "hash": "78bce87f1661",
+      "title": "الوجه الآخر للحرب.. جبهات جوع وأوبئة في اليمن  إضافة للجوع والأوبئة، يواجه اليمنيون ملف الألغام التي قتلت أكثر من 4 آلاف شخص.",
+      "summary": "الوجه الآخر للحرب.. جبهات جوع وأوبئة في اليمن  إضافة للجوع والأوبئة، يواجه اليمنيون ملف الألغام التي قتلت أكثر من 4 آلاف شخص.",
+      "link": "https://alhurra.com/59634",
+      "source": "الحرة",
+      "countryCode": "YE",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1796550533743
+    },
+    {
+      "hash": "cdc3561e9fd4",
+      "title": "حدود كردستان العراق.. رصد تحشيد عسكري إيراني  أنفاق وصواريخ وطائرات مسيرة وقوات خاصة، تشي بتحول في الانتشار العسكري الإيراني قرب العراق.",
+      "summary": "حدود كردستان العراق.. رصد تحشيد عسكري إيراني  أنفاق وصواريخ وطائرات مسيرة وقوات خاصة، تشي بتحول في الانتشار العسكري الإيراني قرب العراق.",
+      "link": "https://alhurra.com/59637",
+      "source": "الحرة",
+      "countryCode": "IQ",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1796550531120
+    },
+    {
+      "hash": "3af3cfc1d6a0",
+      "title": "الشرطة الإسرائيلية تعتقل 6 للاشتباه في تجسسهم لصالح إيران",
+      "summary": "الشرطة الإسرائيلية تعتقل 6 للاشتباه في تجسسهم لصالح إيران",
+      "link": "https://www.skynewsarabia.com/world/1909290-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AA%D9%82%D9%84-6-%D9%84%D9%84%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D8%AA%D8%AC%D8%B3%D8%B3%D9%87%D9%85-%D9%84%D8%B5%D8%A7%D9%84%D8%AD-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "source": "Sky News عربية",
+      "countryCode": "IL",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550528389
+    },
+    {
+      "hash": "336f9de4aaaa",
+      "title": "مسيّرات وقوات خاصة وماعز.. الهند تستنفر للقبض على نمر هارب",
+      "summary": "مسيّرات وقوات خاصة وماعز.. الهند تستنفر للقبض على نمر هارب",
+      "link": "https://www.skynewsarabia.com/varieties/1909292-%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D9%88%D9%82%D9%88%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%88%D9%85%D8%A7%D8%B9%D8%B2-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D8%AA%D8%B3%D8%AA%D9%86%D9%81%D8%B1-%D9%84%D9%84%D9%82%D8%A8%D8%B6-%D9%86%D9%85%D8%B1-%D9%87%D8%A7%D8%B1%D8%A8",
+      "source": "Sky News عربية",
+      "countryCode": "IN",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550525856
+    },
+    {
+      "hash": "268c181cf29c",
+      "title": "أردنية الأصل.. تعرف على زوجة متحدث البيت الأبيض الجديد",
+      "summary": "أردنية الأصل.. تعرف على زوجة متحدث البيت الأبيض الجديد",
+      "link": "https://www.skynewsarabia.com/varieties/1909294-%D8%A3%D8%B1%D8%AF%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%84-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B2%D9%88%D8%AC%D8%A9-%D9%85%D8%AA%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF",
+      "source": "Sky News عربية",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550522765
+    },
+    {
+      "hash": "4c66f303ae6b",
+      "title": "الولايات المتحدة: كيف جرت عملية إعدام نضال حسن رميا بالرصاص؟",
+      "summary": "الولايات المتحدة: كيف جرت عملية إعدام نضال حسن رميا بالرصاص؟",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261206-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%83%D9%8A%D9%81-%D8%AC%D8%B1%D8%AA-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%86%D8%B6%D8%A7%D9%84-%D8%AD%D8%B3%D9%86-%D8%B1%D9%85%D9%8A%D8%A7-%D8%A8%D8%A7%D9%84%D8%B1%D8%B5%D8%A7%D8%B5",
+      "source": "France24 عربي",
+      "countryCode": "US",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550520109
+    },
+    {
+      "hash": "c904a2575d64",
+      "title": "لقاء سعودي إيراني على هامش منتدى الدوحة",
+      "summary": "لقاء سعودي إيراني على هامش منتدى الدوحة",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261206-%D9%84%D9%82%D8%A7%D8%A1-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%B9%D9%84%D9%89-%D9%87%D8%A7%D9%85%D8%B4-%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%AD%D8%A9",
+      "source": "France24 عربي",
+      "countryCode": "QA",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550517483
+    },
+    {
+      "hash": "8110b096f659",
+      "title": "غزة: تضرر وغرق أكثر من 100 ألف خيمة للنازحين بسبب الأمطار",
+      "summary": "غزة: تضرر وغرق أكثر من 100 ألف خيمة للنازحين بسبب الأمطار",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261206-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%B6%D8%B1%D8%B1-%D9%88%D8%BA%D8%B1%D9%82-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-100-%D8%A3%D9%84%D9%81-%D8%AE%D9%8A%D9%85%D8%A9-%D9%84%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1",
+      "source": "France24 عربي",
+      "countryCode": "PS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550514729
+    },
+    {
+      "hash": "ebaf9c8326d4",
+      "title": "عاصفة الانتقادات ضد خطط ألمانيا إنشاء مركز ترحيل في رواندا لم تهدأ",
+      "summary": "عاصفة الانتقادات ضد خطط ألمانيا إنشاء مركز ترحيل في رواندا لم تهدأ",
+      "link": "https://www.dw.com/ar/عاصفة-الانتقادات-ضد-خطط-ألمانيا-إنشاء-مركز-ترحيل-في-رواندا-لم-تهدأ/a-80116355?maca=ara-rss-ar-all-1125-rdf",
+      "source": "DW عربية",
+      "countryCode": "DE",
+      "category": "disaster",
+      "sentiment": "negative",
+      "mood": "sad",
+      "impact": 80,
+      "timestamp": 1796550512060
+    },
+    {
+      "hash": "936114498921",
+      "title": "الوكالة الدولية لأبحاث السرطان: دخان القنب \"قد يكون مسرطناً\" للخصية",
+      "summary": "الوكالة الدولية لأبحاث السرطان: دخان القنب \"قد يكون مسرطناً\" للخصية",
+      "link": "https://www.dw.com/ar/الوكالة-الدولية-لأبحاث-السرطان-دخان-القنب-قد-يكون-مسرطناً-للخصية/a-80150337?maca=ara-rss-ar-all-1125-rdf",
+      "source": "DW عربية",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550509235
+    },
+    {
+      "hash": "c5e905cae5c3",
+      "title": "مدير سي آي إيه: بوتين ماضٍ في الحرب هذا الشتاء والتفاوض مؤجل للربيع",
+      "summary": "مدير سي آي إيه: بوتين ماضٍ في الحرب هذا الشتاء والتفاوض مؤجل للربيع",
+      "link": "https://www.dw.com/ar/مدير-سي-آي-إيه-بوتين-ماضٍ-في-الحرب-هذا-الشتاء-والتفاوض-مؤجل-للربيع/a-80151717?maca=ara-rss-ar-all-1125-rdf",
+      "source": "DW عربية",
+      "countryCode": null,
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1796550505965
+    },
+    {
+      "hash": "0937a6ba712a",
+      "title": "تصاعد المواجهات بين مناصري حزب الله والقوى الأمنية في بيروت",
+      "summary": "تصاعد المواجهات بين مناصري حزب الله والقوى الأمنية في بيروت",
+      "link": "https://www.bbc.com/arabic/articles/cqrkg8j4rpnvo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC عربي",
+      "countryCode": "LB",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1796550503300
+    },
+    {
+      "hash": "766fb5ef88ff",
+      "title": "الأمطار تغرق خيام النازحين في غزة، وأزمة المأوى تتفاقم",
+      "summary": "الأمطار تغرق خيام النازحين في غزة، وأزمة المأوى تتفاقم",
+      "link": "https://www.bbc.com/arabic/articles/cmy86lz8zyypo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC عربي",
+      "countryCode": "PS",
+      "category": "crisis",
+      "sentiment": "negative",
+      "mood": "anxious",
+      "impact": 70,
+      "timestamp": 1796550500210
+    },
+    {
+      "hash": "a21f2bc6790b",
+      "title": "الحرس الثوري يعلن وقوع انفجارات في خمس ناقلات نفط، وطهران مستعدة لـ \"حوار مشروط\"",
+      "summary": "الحرس الثوري يعلن وقوع انفجارات في خمس ناقلات نفط، وطهران مستعدة لـ \"حوار مشروط\"",
+      "link": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC عربي",
+      "countryCode": "IR",
+      "category": "disaster",
+      "sentiment": "negative",
+      "mood": "sad",
+      "impact": 80,
+      "timestamp": 1796550497595
+    },
     {
       "hash": "20141e2ca997",
       "title": "Cars swept away as floods devastate Portugal’s Azores",
