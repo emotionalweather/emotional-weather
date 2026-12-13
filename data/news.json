@@ -1,52 +1,153 @@
 {
-  "updated_at": "2026-12-12T11:44:10.322Z",
-  "total": 120,
+  "updated_at": "2026-12-13T03:51:11.350Z",
+  "total": 160,
   "new_count": 40,
   "ai_success": 0,
   "ai_fallback": 40,
   "global": {
-    "score": 42,
-    "totalArticles": 120,
+    "score": 43,
+    "totalArticles": 160,
     "categories": {
-      "war": 21,
-      "politics": 88,
-      "economy": 3,
-      "positive": 4,
-      "disaster": 1,
-      "crisis": 2,
-      "culture": 1
+      "politics": 114,
+      "disaster": 3,
+      "crisis": 4,
+      "positive": 7,
+      "war": 26,
+      "economy": 4,
+      "culture": 2
     }
   },
   "countries": {
-    "IR": {
-      "score": 20,
-      "articleCount": 4,
-      "categories": {
-        "war": 2,
-        "politics": 2
-      }
-    },
     "RS": {
-      "score": 30,
-      "articleCount": 4,
-      "categories": {
-        "politics": 3,
-        "war": 1
-      }
-    },
-    "DE": {
       "score": 39,
-      "articleCount": 4,
+      "articleCount": 9,
       "categories": {
-        "politics": 3,
+        "politics": 7,
+        "disaster": 1,
         "war": 1
       }
     },
-    "RU": {
+    "IL": {
+      "score": 50,
+      "articleCount": 18,
+      "categories": {
+        "politics": 18
+      }
+    },
+    "IT": {
       "score": 50,
       "articleCount": 1,
       "categories": {
         "politics": 1
+      }
+    },
+    "PT": {
+      "score": 20,
+      "articleCount": 1,
+      "categories": {
+        "crisis": 1
+      }
+    },
+    "UA": {
+      "score": 38,
+      "articleCount": 8,
+      "categories": {
+        "positive": 1,
+        "war": 6,
+        "disaster": 1
+      }
+    },
+    "US": {
+      "score": 40,
+      "articleCount": 6,
+      "categories": {
+        "politics": 4,
+        "war": 2
+      }
+    },
+    "IR": {
+      "score": 36,
+      "articleCount": 5,
+      "categories": {
+        "politics": 3,
+        "war": 2
+      }
+    },
+    "SA": {
+      "score": 43,
+      "articleCount": 9,
+      "categories": {
+        "war": 2,
+        "politics": 5,
+        "positive": 2
+      }
+    },
+    "PS": {
+      "score": 38,
+      "articleCount": 10,
+      "categories": {
+        "politics": 6,
+        "war": 4
+      }
+    },
+    "CN": {
+      "score": 0,
+      "articleCount": 2,
+      "categories": {
+        "war": 1,
+        "politics": 1
+      }
+    },
+    "IN": {
+      "score": 63,
+      "articleCount": 1,
+      "categories": {
+        "economy": 1
+      }
+    },
+    "EG": {
+      "score": 50,
+      "articleCount": 2,
+      "categories": {
+        "politics": 2
+      }
+    },
+    "RU": {
+      "score": 76,
+      "articleCount": 2,
+      "categories": {
+        "positive": 1,
+        "politics": 1
+      }
+    },
+    "NG": {
+      "score": 80,
+      "articleCount": 1,
+      "categories": {
+        "culture": 1
+      }
+    },
+    "TR": {
+      "score": 50,
+      "articleCount": 1,
+      "categories": {
+        "politics": 1
+      }
+    },
+    "AE": {
+      "score": 50,
+      "articleCount": 2,
+      "categories": {
+        "politics": 1,
+        "culture": 1
+      }
+    },
+    "DE": {
+      "score": 50,
+      "articleCount": 4,
+      "categories": {
+        "politics": 3,
+        "war": 1
       }
     },
     "ES": {
@@ -56,70 +157,535 @@
         "politics": 3
       }
     },
-    "PS": {
-      "score": 23,
-      "articleCount": 9,
-      "categories": {
-        "politics": 5,
-        "war": 4
-      }
-    },
-    "IL": {
-      "score": 50,
-      "articleCount": 17,
-      "categories": {
-        "politics": 17
-      }
-    },
-    "US": {
-      "score": 0,
-      "articleCount": 4,
-      "categories": {
-        "war": 2,
-        "politics": 2
-      }
-    },
     "GB": {
       "score": 50,
       "articleCount": 1,
       "categories": {
         "politics": 1
       }
-    },
-    "SA": {
-      "score": 39,
-      "articleCount": 4,
-      "categories": {
-        "positive": 1,
-        "war": 1,
-        "politics": 2
-      }
-    },
-    "UA": {
-      "score": 5,
-      "articleCount": 6,
-      "categories": {
-        "war": 5,
-        "disaster": 1
-      }
-    },
-    "LB": {
-      "score": 20,
-      "articleCount": 3,
-      "categories": {
-        "crisis": 2,
-        "politics": 1
-      }
-    },
-    "AE": {
-      "score": 80,
-      "articleCount": 1,
-      "categories": {
-        "culture": 1
-      }
     }
   },
   "articles": [
+    {
+      "hash": "84bd63f38ac5",
+      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+      "summary": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+      "source": "NY Times",
+      "countryCode": "RS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133870349
+    },
+    {
+      "hash": "8ecd9dad4608",
+      "title": "US lawmakers demand hearings over claims DEA let fentanyl flood streets",
+      "summary": "US lawmakers demand hearings over claims DEA let fentanyl flood streets",
+      "link": "<![CDATA[https://rt-english.com/news/650074-democrats-hearings-dea-fentanyl-scandal/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
+      "source": "RT",
+      "countryCode": null,
+      "category": "disaster",
+      "sentiment": "negative",
+      "mood": "sad",
+      "impact": 80,
+      "timestamp": 1797133866570
+    },
+    {
+      "hash": "97a1c70d6e1d",
+      "title": "Ben-Gvir blasted with water cannon as Israeli protesters block highway (VIDEOS)",
+      "summary": "Ben-Gvir blasted with water cannon as Israeli protesters block highway (VIDEOS)",
+      "link": "<![CDATA[https://rt-english.com/news/650076-israel-protests-ben-gvir-water/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
+      "source": "RT",
+      "countryCode": "IL",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133863990
+    },
+    {
+      "hash": "8168cb9e3daf",
+      "title": "‘Down with arms, up with wages’: Anti-Meloni protesters clash with police in Rome (VIDEOS)",
+      "summary": "‘Down with arms, up with wages’: Anti-Meloni protesters clash with police in Rome (VIDEOS)",
+      "link": "<![CDATA[https://rt-english.com/news/650077-italian-police-fire-water-cannons/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
+      "source": "RT",
+      "countryCode": "IT",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133861476
+    },
+    {
+      "hash": "fbbfc675291e",
+      "title": "Carles Puigdemont: regreso de un héroe por accidente",
+      "summary": "Carles Puigdemont: regreso de un héroe por accidente",
+      "link": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regreso-de-un-heroe-por-accidente.html",
+      "source": "El País",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133858450
+    },
+    {
+      "hash": "cdb63f36b81f",
+      "title": "Puigdemont, en otra Cataluña",
+      "summary": "Puigdemont, en otra Cataluña",
+      "link": "https://elpais.com/opinion/2026-12-13/puigdemont-en-otra-cataluna.html",
+      "source": "El País",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133847474
+    },
+    {
+      "hash": "c0c71b1fbd48",
+      "title": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés",
+      "summary": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés",
+      "link": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
+      "source": "Le Monde",
+      "countryCode": "RS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133844228
+    },
+    {
+      "hash": "0f9c70a1fec1",
+      "title": "Présidentielle 2027 : Les Ecologistes dans l’attente des résultats de leur consultation sur le ralliement à Jean-Luc Mélenchon",
+      "summary": "Présidentielle 2027 : Les Ecologistes dans l’attente des résultats de leur consultation sur le ralliement à Jean-Luc Mélenchon",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html",
+      "source": "Le Monde",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133841592
+    },
+    {
+      "hash": "314e2a807d18",
+      "title": "Quatre déserteurs russes racontent l’horreur de la guerre de Poutine : « Plus d’une centaine de soldats sont morts dans mes bras »",
+      "summary": "Quatre déserteurs russes racontent l’horreur de la guerre de Poutine : « Plus d’une centaine de soldats sont morts dans mes bras »",
+      "link": "https://www.lemonde.fr/international/article/2026/12/12/quatre-deserteurs-russes-racontent-l-horreur-de-la-guerre-de-poutine-plus-d-une-centaine-de-soldats-sont-morts-dans-mes-bras_6821180_3210.html",
+      "source": "Le Monde",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133838320
+    },
+    {
+      "hash": "6b1789119239",
+      "title": "Footage shows huge fireball at Serbian explosives factory",
+      "summary": "Footage shows huge fireball at Serbian explosives factory",
+      "link": "https://www.euronews.com/video/2026/12/12/footage-shows-huge-fireball-at-serbian-explosives-factory",
+      "source": "Euronews English",
+      "countryCode": "RS",
+      "category": "disaster",
+      "sentiment": "negative",
+      "mood": "sad",
+      "impact": 80,
+      "timestamp": 1797133835655
+    },
+    {
+      "hash": "41349ec222a4",
+      "title": "Lisbon and Rome see mass protests over housing crisis and soaring living costs",
+      "summary": "Lisbon and Rome see mass protests over housing crisis and soaring living costs",
+      "link": "https://www.euronews.com/2026/12/12/lisbon-and-rome-see-mass-protests-over-housing-crisis-and-soaring-living-costs",
+      "source": "Euronews English",
+      "countryCode": "PT",
+      "category": "crisis",
+      "sentiment": "negative",
+      "mood": "anxious",
+      "impact": 70,
+      "timestamp": 1797133832361
+    },
+    {
+      "hash": "c51dcb0e931e",
+      "title": "Tokayev praises Trump's Ukraine peace effort ahead of G20",
+      "summary": "Tokayev praises Trump's Ukraine peace effort ahead of G20",
+      "link": "https://www.euronews.com/2026/12/12/tokayev-praises-trumps-ukraine-peace-effort-ahead-of-g20",
+      "source": "Euronews English",
+      "countryCode": "UA",
+      "category": "positive",
+      "sentiment": "positive",
+      "mood": "hope",
+      "impact": 75,
+      "timestamp": 1797133829491
+    },
+    {
+      "hash": "fcddfb3f8b2f",
+      "title": "Rallies and recrimination in wake of brutal NY killing of Asian cook",
+      "summary": "Rallies and recrimination in wake of brutal NY killing of Asian cook",
+      "link": "https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133825929
+    },
+    {
+      "hash": "1fc81ac24985",
+      "title": "G20 summit: US downplays expectations for Trump-Xi dinner",
+      "summary": "G20 summit: US downplays expectations for Trump-Xi dinner",
+      "link": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133823315
+    },
+    {
+      "hash": "7e98f2f37c58",
+      "title": "Haiti: Gang violence near capital city sees thousands evacuated",
+      "summary": "Haiti: Gang violence near capital city sees thousands evacuated",
+      "link": "https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "countryCode": "US",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133820192
+    },
+    {
+      "hash": "944abc72ef4a",
+      "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+      "summary": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+      "link": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
+      "source": "France24 English",
+      "countryCode": "UA",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1797133817317
+    },
+    {
+      "hash": "526c955d8b7c",
+      "title": "Iran's Mojtaba Khamenei declines title of top religious authority",
+      "summary": "Iran's Mojtaba Khamenei declines title of top religious authority",
+      "link": "https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority",
+      "source": "France24 English",
+      "countryCode": "IR",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133814737
+    },
+    {
+      "hash": "6a5713cbac1d",
+      "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+      "summary": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+      "link": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+      "source": "France24 English",
+      "countryCode": "SA",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1797133812138
+    },
+    {
+      "hash": "f0eca22487e8",
+      "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+      "summary": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+      "link": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246",
+      "source": "Sky News",
+      "countryCode": "PS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133808978
+    },
+    {
+      "hash": "5b9868794d34",
+      "title": "Family of Chinese chef killed in subway attack arrive in US, Trump confirms",
+      "summary": "Family of Chinese chef killed in subway attack arrive in US, Trump confirms",
+      "link": "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244",
+      "source": "Sky News",
+      "countryCode": "CN",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1797133805645
+    },
+    {
+      "hash": "81c6d3850a78",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "summary": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC World",
+      "countryCode": "RS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133800105
+    },
+    {
+      "hash": "407ba5a0919f",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "summary": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC World",
+      "countryCode": "RS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133797042
+    },
+    {
+      "hash": "42250ee90df3",
+      "title": "كندا والهند تختتمان مفاوضات التجارة الحرة لخفض أو إلغاء الرسوم على 95% من التجارة",
+      "summary": "كندا والهند تختتمان مفاوضات التجارة الحرة لخفض أو إلغاء الرسوم على 95% من التجارة",
+      "link": "https://aawsat.com/node/5352094",
+      "source": "الشرق الأوسط",
+      "countryCode": "IN",
+      "category": "economy",
+      "sentiment": "slightly_positive",
+      "mood": "calm",
+      "impact": 45,
+      "timestamp": 1797133794044
+    },
+    {
+      "hash": "262ba96a5c60",
+      "title": "فانس ينعي «عصر العولمة» في خطاب في ميامي قبيل انعقاد «قمة العشرين»",
+      "summary": "فانس ينعي «عصر العولمة» في خطاب في ميامي قبيل انعقاد «قمة العشرين»",
+      "link": "https://aawsat.com/node/5352095",
+      "source": "الشرق الأوسط",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133791402
+    },
+    {
+      "hash": "862eb9aa9cbf",
+      "title": "ترمب يستبعد القيام بعمل عسكري ضد كوبا «في الوقت الراهن»",
+      "summary": "ترمب يستبعد القيام بعمل عسكري ضد كوبا «في الوقت الراهن»",
+      "link": "https://aawsat.com/node/5352096",
+      "source": "الشرق الأوسط",
+      "countryCode": null,
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1797133788447
+    },
+    {
+      "hash": "5bd5f48515ea",
+      "title": "دبلوماسي مخضرم.. آيزنكوت يختار سفيره إلى واشنطن  تعيين بروسور يأتي في وقت جعل آيزنكوت من إعادة صياغة العلاقات الأميركية الإسرائيلية مهمة ذات أولوية قصوى.",
+      "summary": "دبلوماسي مخضرم.. آيزنكوت يختار سفيره إلى واشنطن  تعيين بروسور يأتي في وقت جعل آيزنكوت من إعادة صياغة العلاقات الأميركية الإسرائيلية مهمة ذات أولوية قصوى.",
+      "link": "https://alhurra.com/61471",
+      "source": "الحرة",
+      "countryCode": "US",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133785975
+    },
+    {
+      "hash": "aac18ea2f69a",
+      "title": "مصادر لـ&#8221;الحرة&#8221;: الزيدي يوفد قائدا أمنيا إلى قاآني بعد ضربات من العراق على السعودية  الرياض أبلغت بغداد أنها لا تريد الرد على الضربات التي انطلقت من العراق، بانتظار تحرك حكومة الزيدي، وفق مصادر استخباراتية تحدثت لـ\"الحرة\".",
+      "summary": "مصادر لـ&#8221;الحرة&#8221;: الزيدي يوفد قائدا أمنيا إلى قاآني بعد ضربات من العراق على السعودية  الرياض أبلغت بغداد أنها لا تريد الرد على الضربات التي انطلقت من العراق، بانتظار تحرك حكومة الزيدي، وفق مصادر استخباراتية تحدثت لـ\"الحرة\".",
+      "link": "https://alhurra.com/61476",
+      "source": "الحرة",
+      "countryCode": "SA",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1797133783478
+    },
+    {
+      "hash": "7e6c510eb833",
+      "title": "مصر وصندوق النقد.. نهاية برنامج الـ48 شهرا  الرئيس المصري طالب بإعداد برنامج وطني لمرحلة ما بعد صندوق النقد الدولي.",
+      "summary": "مصر وصندوق النقد.. نهاية برنامج الـ48 شهرا  الرئيس المصري طالب بإعداد برنامج وطني لمرحلة ما بعد صندوق النقد الدولي.",
+      "link": "https://alhurra.com/61482",
+      "source": "الحرة",
+      "countryCode": "EG",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1797133780751
+    },
+    {
+      "hash": "62dd80a32d5b",
+      "title": "كيف يسهم تدفق الماء إلى الدماغ خلال النوم في استعادة نشاطه؟",
+      "summary": "كيف يسهم تدفق الماء إلى الدماغ خلال النوم في استعادة نشاطه؟",
+      "link": "https://www.skynewsarabia.com/technology/1910858-%D9%8A%D8%B3%D9%87%D9%85-%D8%AA%D8%AF%D9%81%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA-%D8%A7%D9%84%D9%86%D9%88%D9%85-%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-%D9%86%D8%B4%D8%A7%D8%B7%D9%87",
+      "source": "Sky News عربية",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133777299
+    },
+    {
+      "hash": "91e163ac9c13",
+      "title": "ترامب يحث زيلينسكي على التوجه إلى موسكو للتفاوض على السلام",
+      "summary": "ترامب يحث زيلينسكي على التوجه إلى موسكو للتفاوض على السلام",
+      "link": "https://www.skynewsarabia.com/world/1910861-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AD%D8%AB-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%87-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D9%84%D9%84%D8%AA%D9%81%D8%A7%D9%88%D8%B6-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85",
+      "source": "Sky News عربية",
+      "countryCode": "RU",
+      "category": "positive",
+      "sentiment": "positive",
+      "mood": "hope",
+      "impact": 75,
+      "timestamp": 1797133773603
+    },
+    {
+      "hash": "cc3949717223",
+      "title": "ترامب: لا نفكر في عمل عسكري ضد كوبا \"في الوقت الراهن\"",
+      "summary": "ترامب: لا نفكر في عمل عسكري ضد كوبا \"في الوقت الراهن\"",
+      "link": "https://www.skynewsarabia.com/world/1910863-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%86%D9%81%D9%83%D8%B1-%D8%B9%D9%85%D9%84-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%B6%D8%AF-%D9%83%D9%88%D8%A8%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D8%B1%D8%A7%D9%87%D9%86",
+      "source": "Sky News عربية",
+      "countryCode": null,
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1797133770046
+    },
+    {
+      "hash": "cd7b50cdaf61",
+      "title": "غارات سعودية تستهدف صنعاء وصعدة والحوثيون يهاجمون عدن والمركز المالي في الرياض وميناء جدة",
+      "summary": "غارات سعودية تستهدف صنعاء وصعدة والحوثيون يهاجمون عدن والمركز المالي في الرياض وميناء جدة",
+      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261212-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D8%B5%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D8%B9%D8%AF%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AC%D8%AF%D8%A9",
+      "source": "France24 عربي",
+      "countryCode": "SA",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133767430
+    },
+    {
+      "hash": "3a4daa1630f8",
+      "title": "نيجيريا تؤكد وجود سفن أمريكية وأوروبية في مياهها الإقليمية",
+      "summary": "نيجيريا تؤكد وجود سفن أمريكية وأوروبية في مياهها الإقليمية",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261212-%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D8%A7-%D8%AA%D8%A4%D9%83%D8%AF-%D9%88%D8%AC%D9%88%D8%AF-%D8%B3%D9%81%D9%86-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%88%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D9%8A%D8%A7%D9%87%D9%87%D8%A7-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9",
+      "source": "France24 عربي",
+      "countryCode": "NG",
+      "category": "culture",
+      "sentiment": "positive",
+      "mood": "joy",
+      "impact": 35,
+      "timestamp": 1797133764672
+    },
+    {
+      "hash": "6bea07021470",
+      "title": "قبيل لقاء أردوغان وترامب، هل تتخلص تركيا من منظومة إس 400 الروسية؟",
+      "summary": "قبيل لقاء أردوغان وترامب، هل تتخلص تركيا من منظومة إس 400 الروسية؟",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261212-%D9%82%D8%A8%D9%8A%D9%84-%D9%84%D9%82%D8%A7%D8%A1-%D8%A3%D8%B1%D8%AF%D9%88%D8%BA%D8%A7%D9%86-%D9%88%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%87%D9%84-%D8%AA%D8%AA%D8%AE%D9%84%D8%B5-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%85%D9%86-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D8%B3-400-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9",
+      "source": "France24 عربي",
+      "countryCode": "TR",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133760751
+    },
+    {
+      "hash": "d536d1aa5679",
+      "title": "السايس في مصر.. كيف تحول ركن السيارة إلى مصدر نزاع يومي؟",
+      "summary": "السايس في مصر.. كيف تحول ركن السيارة إلى مصدر نزاع يومي؟",
+      "link": "https://www.dw.com/ar/السايس-في-مصر-كيف-تحول-ركن-السيارة-إلى-مصدر-نزاع-يومي؟/a-80204197?maca=ara-rss-ar-all-1125-rdf",
+      "source": "DW عربية",
+      "countryCode": "EG",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133757531
+    },
+    {
+      "hash": "4b1f38cce727",
+      "title": "مؤتمر أبوظبي للمياه.. مليارات وحلول الذكاء الاصطناعي لإنقاذ العالم",
+      "summary": "مؤتمر أبوظبي للمياه.. مليارات وحلول الذكاء الاصطناعي لإنقاذ العالم",
+      "link": "https://www.dw.com/ar/مؤتمر-أبوظبي-للمياه-مليارات-وحلول-الذكاء-الاصطناعي-لإنقاذ-العالم/a-80210299?maca=ara-rss-ar-all-1125-rdf",
+      "source": "DW عربية",
+      "countryCode": "AE",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133754841
+    },
+    {
+      "hash": "15c81bc01cf4",
+      "title": "احتجاجات تعم 40 مدينة ألمانية للمطالبة بحظر حزب البديل",
+      "summary": "احتجاجات تعم 40 مدينة ألمانية للمطالبة بحظر حزب البديل",
+      "link": "https://www.dw.com/ar/احتجاجات-تعم-40-مدينة-ألمانية-للمطالبة-بحظر-حزب-البديل/a-80210448?maca=ara-rss-ar-all-1125-rdf",
+      "source": "DW عربية",
+      "countryCode": null,
+      "category": "crisis",
+      "sentiment": "negative",
+      "mood": "anxious",
+      "impact": 70,
+      "timestamp": 1797133752198
+    },
+    {
+      "hash": "95ad8ed7d2a2",
+      "title": "بين اشتراط أمريكي ونفي سعودي، جدل بشأن ربط الاتفاق النووي بتطبيع الرياض مع إسرائيل",
+      "summary": "بين اشتراط أمريكي ونفي سعودي، جدل بشأن ربط الاتفاق النووي بتطبيع الرياض مع إسرائيل",
+      "link": "https://www.bbc.com/arabic/articles/cmn0lnwp1k5zo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC عربي",
+      "countryCode": "SA",
+      "category": "positive",
+      "sentiment": "positive",
+      "mood": "hope",
+      "impact": 75,
+      "timestamp": 1797133749498
+    },
+    {
+      "hash": "c56444f69dfe",
+      "title": "جماعة أنصار الله تعلن استهداف المركز المالي في الرياض وميناء جدة وخط أنابيب نفط",
+      "summary": "جماعة أنصار الله تعلن استهداف المركز المالي في الرياض وميناء جدة وخط أنابيب نفط",
+      "link": "https://www.bbc.com/arabic/articles/cmlyw5gjq1glo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC عربي",
+      "countryCode": "SA",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797133746606
+    },
+    {
+      "hash": "865cbedfd0a2",
+      "title": "آلاف في تل أبيب في تظاهرتين مؤيدة لحكومة آيزنكوت ومعارضة لها",
+      "summary": "آلاف في تل أبيب في تظاهرتين مؤيدة لحكومة آيزنكوت ومعارضة لها",
+      "link": "https://www.bbc.com/arabic/articles/ckreg449drglo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC عربي",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1797133744079
+    },
     {
       "hash": "facca1e26c62",
       "title": "US Senate moves to avert shutdown after Iran war standoff",
