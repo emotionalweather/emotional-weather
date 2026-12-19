@@ -1,27 +1,132 @@
 {
-  "updated_at": "2026-12-18T22:39:08.859Z",
-  "total": 360,
+  "updated_at": "2026-12-19T01:54:00.366Z",
+  "total": 400,
   "new_count": 40,
   "ai_success": 0,
   "ai_fallback": 40,
   "global": {
     "score": 47,
-    "totalArticles": 360,
+    "totalArticles": 400,
     "categories": {
-      "politics": 274,
-      "health": 4,
+      "health": 7,
+      "politics": 306,
+      "culture": 20,
+      "positive": 9,
+      "war": 34,
       "economy": 11,
-      "war": 33,
-      "positive": 8,
       "sports": 2,
-      "culture": 17,
       "crisis": 6,
       "disaster": 5
     }
   },
   "countries": {
-    "PS": {
+    "JP": {
+      "score": 26,
+      "articleCount": 5,
+      "categories": {
+        "politics": 3,
+        "crisis": 1,
+        "war": 1
+      }
+    },
+    "CN": {
+      "score": 34,
+      "articleCount": 9,
+      "categories": {
+        "politics": 7,
+        "war": 2
+      }
+    },
+    "FR": {
+      "score": 50,
+      "articleCount": 10,
+      "categories": {
+        "politics": 9,
+        "culture": 1
+      }
+    },
+    "KR": {
       "score": 58,
+      "articleCount": 5,
+      "categories": {
+        "politics": 4,
+        "positive": 1
+      }
+    },
+    "PE": {
+      "score": 50,
+      "articleCount": 2,
+      "categories": {
+        "politics": 2
+      }
+    },
+    "IR": {
+      "score": 30,
+      "articleCount": 16,
+      "categories": {
+        "politics": 9,
+        "war": 4,
+        "economy": 1,
+        "culture": 1,
+        "crisis": 1
+      }
+    },
+    "TZ": {
+      "score": 50,
+      "articleCount": 2,
+      "categories": {
+        "politics": 1,
+        "disaster": 1
+      }
+    },
+    "AR": {
+      "score": 50,
+      "articleCount": 4,
+      "categories": {
+        "politics": 4
+      }
+    },
+    "IT": {
+      "score": 80,
+      "articleCount": 1,
+      "categories": {
+        "positive": 1
+      }
+    },
+    "SO": {
+      "score": 50,
+      "articleCount": 1,
+      "categories": {
+        "politics": 1
+      }
+    },
+    "LB": {
+      "score": 46,
+      "articleCount": 9,
+      "categories": {
+        "politics": 6,
+        "crisis": 2,
+        "culture": 1
+      }
+    },
+    "IL": {
+      "score": 50,
+      "articleCount": 8,
+      "categories": {
+        "politics": 7,
+        "war": 1
+      }
+    },
+    "GB": {
+      "score": 73,
+      "articleCount": 3,
+      "categories": {
+        "culture": 1,
+        "politics": 2
+      }
+    },
+    "PS": {
+      "score": 57,
       "articleCount": 9,
       "categories": {
         "politics": 6,
@@ -36,14 +141,6 @@
         "war": 1
       }
     },
-    "FR": {
-      "score": 50,
-      "articleCount": 9,
-      "categories": {
-        "politics": 8,
-        "culture": 1
-      }
-    },
     "PT": {
       "score": 50,
       "articleCount": 1,
@@ -52,47 +149,11 @@
       }
     },
     "CA": {
-      "score": 39,
+      "score": 50,
       "articleCount": 4,
       "categories": {
         "politics": 2,
         "war": 2
-      }
-    },
-    "CN": {
-      "score": 23,
-      "articleCount": 7,
-      "categories": {
-        "war": 2,
-        "politics": 5
-      }
-    },
-    "KR": {
-      "score": 64,
-      "articleCount": 3,
-      "categories": {
-        "positive": 1,
-        "politics": 2
-      }
-    },
-    "LB": {
-      "score": 45,
-      "articleCount": 8,
-      "categories": {
-        "politics": 5,
-        "crisis": 2,
-        "culture": 1
-      }
-    },
-    "IR": {
-      "score": 20,
-      "articleCount": 14,
-      "categories": {
-        "war": 4,
-        "politics": 7,
-        "economy": 1,
-        "culture": 1,
-        "crisis": 1
       }
     },
     "US": {
@@ -120,7 +181,7 @@
       }
     },
     "BR": {
-      "score": 53,
+      "score": 50,
       "articleCount": 3,
       "categories": {
         "politics": 2,
@@ -142,15 +203,6 @@
         "culture": 1,
         "war": 5,
         "positive": 2
-      }
-    },
-    "JP": {
-      "score": 11,
-      "articleCount": 4,
-      "categories": {
-        "crisis": 1,
-        "war": 1,
-        "politics": 2
       }
     },
     "YE": {
@@ -216,21 +268,6 @@
         "politics": 4
       }
     },
-    "IL": {
-      "score": 50,
-      "articleCount": 7,
-      "categories": {
-        "politics": 6,
-        "war": 1
-      }
-    },
-    "GB": {
-      "score": 50,
-      "articleCount": 2,
-      "categories": {
-        "politics": 2
-      }
-    },
     "ZA": {
       "score": 50,
       "articleCount": 4,
@@ -245,58 +282,529 @@
         "politics": 2,
         "war": 2
       }
-    },
-    "TZ": {
-      "score": 20,
-      "articleCount": 1,
-      "categories": {
-        "disaster": 1
-      }
-    },
-    "ET": {
-      "score": 50,
-      "articleCount": 1,
-      "categories": {
-        "politics": 1
-      }
-    },
-    "AR": {
-      "score": 50,
-      "articleCount": 3,
-      "categories": {
-        "politics": 3
-      }
-    },
-    "RS": {
-      "score": 20,
-      "articleCount": 1,
-      "categories": {
-        "crisis": 1
-      }
-    },
-    "RO": {
-      "score": 50,
-      "articleCount": 1,
-      "categories": {
-        "politics": 1
-      }
-    },
-    "AE": {
-      "score": 50,
-      "articleCount": 1,
-      "categories": {
-        "politics": 1
-      }
-    },
-    "TN": {
-      "score": 20,
-      "articleCount": 1,
-      "categories": {
-        "crisis": 1
-      }
     }
   },
   "articles": [
+    {
+      "hash": "bdbd5706a0f3",
+      "title": "Luigi Mangione gets over 35 years in prison for killing UnitedHealthcare CEO",
+      "summary": "Luigi Mangione gets over 35 years in prison for killing UnitedHealthcare CEO",
+      "link": "<![CDATA[https://timesofindia.indiatimes.com/world/us/luigi-mangione-gets-over-35-years-in-prison-for-killing-unitedhealthcare-ceo-thompson/articleshow/136863620.cms]]>",
+      "source": "Times of India",
+      "countryCode": null,
+      "category": "health",
+      "sentiment": "negative",
+      "mood": "anxious",
+      "impact": 55,
+      "timestamp": 1797645239364
+    },
+    {
+      "hash": "46a8e6083457",
+      "title": "Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed",
+      "summary": "Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed",
+      "link": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/",
+      "source": "Japan Times",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645236047
+    },
+    {
+      "hash": "57245555fcfb",
+      "title": "Japan considering four income threshold options for elderly medical costs",
+      "summary": "Japan considering four income threshold options for elderly medical costs",
+      "link": "https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/",
+      "source": "Japan Times",
+      "countryCode": "JP",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645233130
+    },
+    {
+      "hash": "bc8142a315c2",
+      "title": "LDP drops plan to start Upper House debates on seat cut bill Monday",
+      "summary": "LDP drops plan to start Upper House debates on seat cut bill Monday",
+      "link": "https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/",
+      "source": "Japan Times",
+      "countryCode": null,
+      "category": "culture",
+      "sentiment": "positive",
+      "mood": "joy",
+      "impact": 35,
+      "timestamp": 1797645230043
+    },
+    {
+      "hash": "024f59105058",
+      "title": "With sky-high airfares, where are Hongkongers headed this Christmas?",
+      "summary": "With sky-high airfares, where are Hongkongers headed this Christmas?",
+      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378526/sky-high-airfares-where-are-hongkongers-headed-christmas",
+      "source": "SCMP",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645226922
+    },
+    {
+      "hash": "56bc02f9e24f",
+      "title": "Jacky Liang marches put paid to the myth of divided overseas Chinese",
+      "summary": "Jacky Liang marches put paid to the myth of divided overseas Chinese",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3378548/jacky-liang-marches-put-paid-myth-divided-overseas-chinese",
+      "source": "SCMP",
+      "countryCode": "CN",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645223765
+    },
+    {
+      "hash": "c06122254183",
+      "title": "France deploys 70,000 police to prevent repeat of October riots",
+      "summary": "France deploys 70,000 police to prevent repeat of October riots",
+      "link": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
+      "source": "SCMP",
+      "countryCode": "FR",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645219170
+    },
+    {
+      "hash": "a7d7dac54831",
+      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "summary": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+      "source": "Al Jazeera",
+      "countryCode": "KR",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645215721
+    },
+    {
+      "hash": "d6715f03f3a3",
+      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "summary": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+      "source": "Al Jazeera",
+      "countryCode": "PE",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645206538
+    },
+    {
+      "hash": "81018c04914d",
+      "title": "Belgian inmates stage prison break worthy of cinema",
+      "summary": "Belgian inmates stage prison break worthy of cinema",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+      "source": "Al Jazeera",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645203373
+    },
+    {
+      "hash": "87958272086e",
+      "title": "Ebonyi Assembly reinstates impeached speaker less than 24 hours",
+      "summary": "Ebonyi Assembly reinstates impeached speaker less than 24 hours",
+      "link": "https://www.premiumtimesng.com/news/top-news/933488-ebonyi-assembly-reinstates-impeached-speaker-less-than-24-hours.html",
+      "source": "Premium Times",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645200255
+    },
+    {
+      "hash": "ec443c2e144b",
+      "title": "UBA Locale: 24 Hours to Go! Are you ready for three days and nights of maximum fun?",
+      "summary": "UBA Locale: 24 Hours to Go! Are you ready for three days and nights of maximum fun?",
+      "link": "https://www.premiumtimesng.com/promoted/933490-uba-locale-24-hours-to-go-are-you-ready-for-three-days-and-nights-of-maximum-fun.html",
+      "source": "Premium Times",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645197144
+    },
+    {
+      "hash": "d31202ffdeff",
+      "title": "Ondo Governor Aiyedatiwa heads to Supreme Court over eligibility to seek reelection in 2028",
+      "summary": "Ondo Governor Aiyedatiwa heads to Supreme Court over eligibility to seek reelection in 2028",
+      "link": "https://www.premiumtimesng.com/news/top-news/933492-ondo-governor-aiyedatiwa-heads-to-supreme-court-over-eligibility-to-seek-reelection-in-2028.html",
+      "source": "Premium Times",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1797645193348
+    },
+    {
+      "hash": "6b14e3fae9fe",
+      "title": "Iran says it will not yield to US economic pressure",
+      "summary": "Iran says it will not yield to US economic pressure",
+      "link": "http://www.africanews.com/2026/12/18/iran-says-it-will-not-yield-to-us-economic-pressure/",
+      "source": "Africanews",
+      "countryCode": "IR",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645190035
+    },
+    {
+      "hash": "46180afaad93",
+      "title": "Zambia opposition leader granted bail but remains behind bars",
+      "summary": "Zambia opposition leader granted bail but remains behind bars",
+      "link": "http://www.africanews.com/2026/12/18/zambia-opposition-leader-granted-bail-but-remains-behind-bars/",
+      "source": "Africanews",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645186662
+    },
+    {
+      "hash": "4660c6764a4e",
+      "title": "JCC 2026: Carthage turns 60, between memory and new voices",
+      "summary": "JCC 2026: Carthage turns 60, between memory and new voices",
+      "link": "http://www.africanews.com/2026/12/18/jcc-2026-carthage-turns-60-between-memory-and-new-voices/",
+      "source": "Africanews",
+      "countryCode": null,
+      "category": "culture",
+      "sentiment": "positive",
+      "mood": "joy",
+      "impact": 35,
+      "timestamp": 1797645183528
+    },
+    {
+      "hash": "c58d7237f80a",
+      "title": "Mozambique: At Least 72 Dead in Army Massacre of Village Militia in Namuno, Cabo Delgado",
+      "summary": "Mozambique: At Least 72 Dead in Army Massacre of Village Militia in Namuno, Cabo Delgado",
+      "link": "https://allafrica.com/stories/202612180394.html",
+      "source": "AllAfrica",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645180293
+    },
+    {
+      "hash": "757bfa48cae6",
+      "title": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
+      "summary": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
+      "link": "https://allafrica.com/stories/202612180397.html",
+      "source": "AllAfrica",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645176971
+    },
+    {
+      "hash": "deedab9becb2",
+      "title": "Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth",
+      "summary": "Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth",
+      "link": "https://allafrica.com/stories/202612180472.html",
+      "source": "AllAfrica",
+      "countryCode": "TZ",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1797645173982
+    },
+    {
+      "hash": "781ce66a09bc",
+      "title": "50 milhões de microlâmpadas enfeitam Centro Histórico de Salvador em festa de Natal que é uma homenagem à cultura baiana",
+      "summary": "50 milhões de microlâmpadas enfeitam Centro Histórico de Salvador em festa de Natal que é uma homenagem à cultura baiana",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/50-milhoes-de-microlampadas-enfeitam-centro-historico-de-salvador-em-festa-de-natal-que-e-uma-homenagem-a-cultura-baiana.ghtml",
+      "source": "Globo",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645170814
+    },
+    {
+      "hash": "c9a9f40f1a73",
+      "title": "Mãe que agrediu filhos na rua em Patrocínio Paulista é denunciada por tortura, diz polícia; investigado por omissão foi preso",
+      "summary": "Mãe que agrediu filhos na rua em Patrocínio Paulista é denunciada por tortura, diz polícia; investigado por omissão foi preso",
+      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/18/mae-que-agrediu-filhos-na-rua-em-patrocinio-paulista-e-denunciada-por-tortura-diz-policia-investigado-por-omissao-foi-preso.ghtml",
+      "source": "Globo",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645165915
+    },
+    {
+      "hash": "449a9a4433b7",
+      "title": "Caso Master: Mendonça determina bloqueio de bens de Ibaneis Rocha, ex-governador do DF, e do presidente do União Brasil",
+      "summary": "Caso Master: Mendonça determina bloqueio de bens de Ibaneis Rocha, ex-governador do DF, e do presidente do União Brasil",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/caso-master-mendonca-determina-bloqueio-de-bens-de-ibaneis-rocha-ex-governador-do-df-e-do-presidente-do-uniao-brasil.ghtml",
+      "source": "Globo",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1797645162620
+    },
+    {
+      "hash": "a0b4a737d212",
+      "title": "US renews $20 billion swap line with Argentina through 2027 election",
+      "summary": "US renews $20 billion swap line with Argentina through 2027 election",
+      "link": "<![CDATA[https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss]]>",
+      "source": "MercoPress",
+      "countryCode": "AR",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1797645158613
+    },
+    {
+      "hash": "2dc493d467f9",
+      "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+      "summary": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+      "source": "NPR World",
+      "countryCode": "IT",
+      "category": "positive",
+      "sentiment": "positive",
+      "mood": "hope",
+      "impact": 75,
+      "timestamp": 1797645155067
+    },
+    {
+      "hash": "33f845c0aa57",
+      "title": "Top Google researcher resigns with warning of ‘AI Chernobyl’",
+      "summary": "Top Google researcher resigns with warning of ‘AI Chernobyl’",
+      "link": "<![CDATA[https://rt-english.com/news/650334-google-researcher-ai-chernobyl/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
+      "source": "RT",
+      "countryCode": null,
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1797645151601
+    },
+    {
+      "hash": "229b16d1c76f",
+      "title": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+      "summary": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+      "link": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "countryCode": null,
+      "category": "health",
+      "sentiment": "negative",
+      "mood": "anxious",
+      "impact": 55,
+      "timestamp": 1797645147827
+    },
+    {
+      "hash": "9afd47d27fed",
+      "title": "Trump calls Taiwan-made chips &apos;made in China&apos;",
+      "summary": "Trump calls Taiwan-made chips &apos;made in China&apos;",
+      "link": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "countryCode": "CN",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645144420
+    },
+    {
+      "hash": "61d6b0683502",
+      "title": "UK PM wants to replace the unelected chamber with an elected Senate",
+      "summary": "UK PM wants to replace the unelected chamber with an elected Senate",
+      "link": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+      "source": "France24 English",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645136147
+    },
+    {
+      "hash": "0f0611af5893",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC World",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645133010
+    },
+    {
+      "hash": "2fa55cf91cdc",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "summary": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC World",
+      "countryCode": null,
+      "category": "health",
+      "sentiment": "negative",
+      "mood": "anxious",
+      "impact": 55,
+      "timestamp": 1797645130069
+    },
+    {
+      "hash": "dcb3b6c11d0e",
+      "title": "ترمب يتوقع لقاء زعيم كوريا الشمالية العام المقبل",
+      "summary": "ترمب يتوقع لقاء زعيم كوريا الشمالية العام المقبل",
+      "link": "https://aawsat.com/node/5354401",
+      "source": "الشرق الأوسط",
+      "countryCode": "KR",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645126942
+    },
+    {
+      "hash": "96465151419b",
+      "title": "إدانة جندي أميركي بالاحتيال الالكتروني لمراهنته على الإطاحة بمادورو",
+      "summary": "إدانة جندي أميركي بالاحتيال الالكتروني لمراهنته على الإطاحة بمادورو",
+      "link": "https://aawsat.com/node/5354403",
+      "source": "الشرق الأوسط",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645123607
+    },
+    {
+      "hash": "e2063b7a496f",
+      "title": "روبيو: اللاجئون الصوماليون دون إقامة دائمة خطر على الأمن القومي",
+      "summary": "روبيو: اللاجئون الصوماليون دون إقامة دائمة خطر على الأمن القومي",
+      "link": "https://aawsat.com/node/5354407",
+      "source": "الشرق الأوسط",
+      "countryCode": "SO",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645120217
+    },
+    {
+      "hash": "eaa97526a95a",
+      "title": "إدانة جندي أميركي راهن على سقوط مادورو ثم شارك في القبض عليه",
+      "summary": "إدانة جندي أميركي راهن على سقوط مادورو ثم شارك في القبض عليه",
+      "link": "https://www.skynewsarabia.com/world/1912292-%D8%A5%D8%AF%D8%A7%D9%86%D8%A9-%D8%AC%D9%86%D8%AF%D9%8A-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%B1%D8%A7%D9%87%D9%86-%D8%B3%D9%82%D9%88%D8%B7-%D9%85%D8%A7%D8%AF%D9%88%D8%B1%D9%88-%D8%AB%D9%85-%D8%B4%D8%A7%D8%B1%D9%83-%D8%A7%D9%84%D9%82%D8%A8%D8%B6-%D8%B9%D9%84%D9%8A%D9%87",
+      "source": "Sky News عربية",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645116833
+    },
+    {
+      "hash": "ddee3174524b",
+      "title": "ترامب يلمح مجددا إلى تحرك في كوبا",
+      "summary": "ترامب يلمح مجددا إلى تحرك في كوبا",
+      "link": "https://www.skynewsarabia.com/world/1912294-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%84%D9%85%D8%AD-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-%D8%AA%D8%AD%D8%B1%D9%83-%D9%83%D9%88%D8%A8%D8%A7",
+      "source": "Sky News عربية",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645113622
+    },
+    {
+      "hash": "6452dd766fa7",
+      "title": "ترامب: نريد استكمال ما بدأناه في إيران",
+      "summary": "ترامب: نريد استكمال ما بدأناه في إيران",
+      "link": "https://www.skynewsarabia.com/middle-east/1912296-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%86%D8%B1%D9%8A%D8%AF-%D8%A7%D8%B3%D8%AA%D9%83%D9%85%D8%A7%D9%84-%D8%A8%D8%AF%D8%A3%D9%86%D8%A7%D9%87-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "source": "Sky News عربية",
+      "countryCode": "IR",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645109542
+    },
+    {
+      "hash": "56ca77d5ea91",
+      "title": "أبرز مهام قوة اليونيفيل بعد إنهاء ولايتها في جنوب لبنان",
+      "summary": "أبرز مهام قوة اليونيفيل بعد إنهاء ولايتها في جنوب لبنان",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261218-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%85%D9%87%D8%A7%D9%85-%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D8%A8%D8%B9%D8%AF-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D9%88%D9%84%D8%A7%D9%8A%D8%AA%D9%87%D8%A7-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+      "source": "France24 عربي",
+      "countryCode": "LB",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645104482
+    },
+    {
+      "hash": "df0781db1222",
+      "title": "ترقب في إسرائيل ليوم جديد من التظاهربدعوة من نتانياهو",
+      "summary": "ترقب في إسرائيل ليوم جديد من التظاهربدعوة من نتانياهو",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261218-%D8%AA%D8%B1%D9%82%D8%A8-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D9%8A%D9%88%D9%85-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D8%A8%D8%AF%D8%B9%D9%88%D8%A9-%D9%85%D9%86-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+      "source": "France24 عربي",
+      "countryCode": "IL",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645098396
+    },
+    {
+      "hash": "22bf84a82600",
+      "title": "بيرنهام بشأن خطط مجلس اللوردات: لا يمكن لبريطانيا أن تكون \"دولة متحفية\"",
+      "summary": "بيرنهام بشأن خطط مجلس اللوردات: لا يمكن لبريطانيا أن تكون \"دولة متحفية\"",
+      "link": "https://www.bbc.com/arabic/articles/ckd61645v444o?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC عربي",
+      "countryCode": "GB",
+      "category": "culture",
+      "sentiment": "positive",
+      "mood": "joy",
+      "impact": 35,
+      "timestamp": 1797645094391
+    },
+    {
+      "hash": "f35a2dc95a67",
+      "title": "توجه في مجلس الأمن الدولي نحو تعيين أمين عام مؤقت للأمم المتحدة",
+      "summary": "توجه في مجلس الأمن الدولي نحو تعيين أمين عام مؤقت للأمم المتحدة",
+      "link": "https://www.bbc.com/arabic/articles/c68j4je0zdgdo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC عربي",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1797645091176
+    },
     {
       "hash": "f89716cd02fd",
       "title": "Why the UN may be without a secretary-general on 1 January",
