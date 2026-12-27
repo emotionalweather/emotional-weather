@@ -1,41 +1,122 @@
 {
-  "updated_at": "2026-12-27T17:24:40.043Z",
-  "total": 360,
+  "updated_at": "2026-12-27T21:53:36.467Z",
+  "total": 400,
   "new_count": 40,
   "ai_success": 0,
   "ai_fallback": 40,
   "global": {
-    "score": 40,
-    "totalArticles": 360,
+    "score": 41,
+    "totalArticles": 400,
     "categories": {
-      "politics": 248,
+      "culture": 9,
+      "politics": 277,
+      "war": 70,
+      "economy": 6,
+      "sports": 8,
+      "positive": 3,
       "health": 1,
-      "war": 64,
       "disaster": 14,
-      "crisis": 12,
-      "positive": 2,
-      "sports": 6,
-      "culture": 8,
-      "economy": 5
+      "crisis": 12
     }
   },
   "countries": {
+    "IL": {
+      "score": 21,
+      "articleCount": 40,
+      "categories": {
+        "politics": 23,
+        "war": 14,
+        "crisis": 3
+      }
+    },
+    "CM": {
+      "score": 50,
+      "articleCount": 7,
+      "categories": {
+        "politics": 7
+      }
+    },
     "RS": {
       "score": 50,
-      "articleCount": 8,
+      "articleCount": 14,
       "categories": {
-        "politics": 6,
+        "politics": 12,
         "positive": 1,
         "disaster": 1
       }
     },
-    "IL": {
-      "score": 20,
-      "articleCount": 37,
+    "IT": {
+      "score": 42,
+      "articleCount": 5,
       "categories": {
-        "war": 13,
-        "politics": 21,
-        "crisis": 3
+        "politics": 4,
+        "crisis": 1
+      }
+    },
+    "ET": {
+      "score": 42,
+      "articleCount": 11,
+      "categories": {
+        "war": 5,
+        "politics": 5,
+        "positive": 1
+      }
+    },
+    "SO": {
+      "score": 50,
+      "articleCount": 2,
+      "categories": {
+        "politics": 2
+      }
+    },
+    "UA": {
+      "score": 47,
+      "articleCount": 23,
+      "categories": {
+        "politics": 13,
+        "disaster": 5,
+        "culture": 1,
+        "war": 4
+      }
+    },
+    "NG": {
+      "score": 44,
+      "articleCount": 6,
+      "categories": {
+        "politics": 5,
+        "crisis": 1
+      }
+    },
+    "EG": {
+      "score": 59,
+      "articleCount": 11,
+      "categories": {
+        "sports": 1,
+        "politics": 10
+      }
+    },
+    "SA": {
+      "score": 50,
+      "articleCount": 10,
+      "categories": {
+        "politics": 6,
+        "war": 4
+      }
+    },
+    "IR": {
+      "score": 0,
+      "articleCount": 8,
+      "categories": {
+        "war": 4,
+        "politics": 4
+      }
+    },
+    "SY": {
+      "score": 30,
+      "articleCount": 5,
+      "categories": {
+        "politics": 3,
+        "war": 2
       }
     },
     "PE": {
@@ -44,16 +125,6 @@
       "categories": {
         "war": 1,
         "politics": 1
-      }
-    },
-    "UA": {
-      "score": 39,
-      "articleCount": 21,
-      "categories": {
-        "politics": 11,
-        "disaster": 5,
-        "culture": 1,
-        "war": 4
       }
     },
     "FI": {
@@ -72,25 +143,11 @@
         "politics": 3
       }
     },
-    "CM": {
-      "score": 50,
-      "articleCount": 5,
-      "categories": {
-        "politics": 5
-      }
-    },
     "BD": {
       "score": 50,
       "articleCount": 1,
       "categories": {
         "politics": 1
-      }
-    },
-    "EG": {
-      "score": 50,
-      "articleCount": 9,
-      "categories": {
-        "politics": 9
       }
     },
     "PS": {
@@ -104,7 +161,7 @@
       }
     },
     "LB": {
-      "score": 28,
+      "score": 30,
       "articleCount": 10,
       "categories": {
         "politics": 4,
@@ -113,7 +170,7 @@
       }
     },
     "US": {
-      "score": 18,
+      "score": 17,
       "articleCount": 10,
       "categories": {
         "war": 1,
@@ -122,7 +179,7 @@
       }
     },
     "RU": {
-      "score": 26,
+      "score": 31,
       "articleCount": 6,
       "categories": {
         "politics": 4,
@@ -134,30 +191,6 @@
       "articleCount": 1,
       "categories": {
         "politics": 1
-      }
-    },
-    "IT": {
-      "score": 36,
-      "articleCount": 4,
-      "categories": {
-        "crisis": 1,
-        "politics": 3
-      }
-    },
-    "SY": {
-      "score": 12,
-      "articleCount": 4,
-      "categories": {
-        "war": 2,
-        "politics": 2
-      }
-    },
-    "IR": {
-      "score": 0,
-      "articleCount": 7,
-      "categories": {
-        "war": 3,
-        "politics": 4
       }
     },
     "IQ": {
@@ -221,19 +254,11 @@
       }
     },
     "FR": {
-      "score": 14,
+      "score": 0,
       "articleCount": 2,
       "categories": {
         "war": 1,
         "politics": 1
-      }
-    },
-    "NG": {
-      "score": 34,
-      "articleCount": 5,
-      "categories": {
-        "crisis": 1,
-        "politics": 4
       }
     },
     "PK": {
@@ -241,14 +266,6 @@
       "articleCount": 2,
       "categories": {
         "politics": 2
-      }
-    },
-    "SA": {
-      "score": 23,
-      "articleCount": 9,
-      "categories": {
-        "politics": 5,
-        "war": 4
       }
     },
     "ID": {
@@ -264,23 +281,529 @@
       "categories": {
         "politics": 1
       }
-    },
-    "YE": {
-      "score": 50,
-      "articleCount": 1,
-      "categories": {
-        "politics": 1
-      }
-    },
-    "TR": {
-      "score": 50,
-      "articleCount": 1,
-      "categories": {
-        "politics": 1
-      }
     }
   },
   "articles": [
+    {
+      "hash": "a703b05393ca",
+      "title": "UK implements ‘anti-drone’ defense zones; in the South Atlantic drones are part of defense",
+      "summary": "UK implements ‘anti-drone’ defense zones; in the South Atlantic drones are part of defense",
+      "link": "<![CDATA[https://en.mercopress.com/2026/12/27/uk-implements-anti-drone-defense-zones-in-the-south-atlantic-drones-are-part-of-defense?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss]]>",
+      "source": "MercoPress",
+      "countryCode": null,
+      "category": "culture",
+      "sentiment": "positive",
+      "mood": "joy",
+      "impact": 35,
+      "timestamp": 1798408415465
+    },
+    {
+      "hash": "e277137ad18a",
+      "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
+      "summary": "Senior Hezbollah figure killed in Israeli strike near Beirut",
+      "link": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205?cmp=rss",
+      "source": "CBC Canada",
+      "countryCode": "IL",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408412023
+    },
+    {
+      "hash": "685fd5fb3d91",
+      "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
+      "summary": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
+      "link": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss",
+      "source": "CBC Canada",
+      "countryCode": "CM",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408408527
+    },
+    {
+      "hash": "87819c7fa43c",
+      "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+      "summary": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+      "link": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss",
+      "source": "CBC Canada",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408405154
+    },
+    {
+      "hash": "05e95c181115",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "summary": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "source": "NPR World",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1798408401826
+    },
+    {
+      "hash": "42b87b7b89a4",
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "summary": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "source": "NPR World",
+      "countryCode": null,
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798408397152
+    },
+    {
+      "hash": "3cf37c834542",
+      "title": "AI-generated bills overwhelm US Congress – Axios",
+      "summary": "AI-generated bills overwhelm US Congress – Axios",
+      "link": "<![CDATA[https://rt-english.com/news/650632-ai-generated-bills-overwhelm-us-congress-axios/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
+      "source": "RT",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408393232
+    },
+    {
+      "hash": "0eb1d1cd04c4",
+      "title": "Belgian defense minister wants US F-16s stripped for parts to prop up Kiev",
+      "summary": "Belgian defense minister wants US F-16s stripped for parts to prop up Kiev",
+      "link": "<![CDATA[https://rt-english.com/news/650634-belgium-ukrainian-f16-salvage/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
+      "source": "RT",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1798408390094
+    },
+    {
+      "hash": "7dc0e6257259",
+      "title": "Student-backed Radomir Saicic set to become Serbia’s president",
+      "summary": "Student-backed Radomir Saicic set to become Serbia’s president",
+      "link": "<![CDATA[https://rt-english.com/news/650635-serbia-saicic-victory-landslide/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
+      "source": "RT",
+      "countryCode": "RS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1798408386277
+    },
+    {
+      "hash": "25a2ac35304c",
+      "title": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola",
+      "summary": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola",
+      "link": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
+      "source": "Le Monde",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408379856
+    },
+    {
+      "hash": "5b30cba47928",
+      "title": "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine",
+      "summary": "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine",
+      "link": "https://www.lemonde.fr/videos/video/2026/12/27/stravaleaks-comment-le-monde-a-enquete-sur-les-deplacements-indiscrets-d-agents-de-securite-de-vladimir-poutine_6825868_1669088.html",
+      "source": "Le Monde",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408375300
+    },
+    {
+      "hash": "d3a6e4d88f1a",
+      "title": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
+      "summary": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
+      "source": "Le Monde",
+      "countryCode": "IT",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408354205
+    },
+    {
+      "hash": "2c630a40ba77",
+      "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+      "summary": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+      "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+      "source": "Euronews English",
+      "countryCode": "ET",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798408348838
+    },
+    {
+      "hash": "da55df22fcc0",
+      "title": "Serbia's student-backed Radomir Saičić claims decisive election victory",
+      "summary": "Serbia's student-backed Radomir Saičić claims decisive election victory",
+      "link": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory",
+      "source": "Euronews English",
+      "countryCode": "RS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1798408344881
+    },
+    {
+      "hash": "cc979495e1f4",
+      "title": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+      "summary": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+      "link": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+      "source": "Euronews English",
+      "countryCode": "SO",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408341266
+    },
+    {
+      "hash": "de0d783257df",
+      "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+      "summary": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+      "link": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "countryCode": "UA",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408337007
+    },
+    {
+      "hash": "63ce115828c6",
+      "title": "Are plastic-free coffee pods better for the planet or just marketing?",
+      "summary": "Are plastic-free coffee pods better for the planet or just marketing?",
+      "link": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "countryCode": null,
+      "category": "economy",
+      "sentiment": "slightly_positive",
+      "mood": "calm",
+      "impact": 45,
+      "timestamp": 1798408332551
+    },
+    {
+      "hash": "63e085ed31b2",
+      "title": "Serbia&apos;s student movement declares victory in presidential election",
+      "summary": "Serbia&apos;s student movement declares victory in presidential election",
+      "link": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "countryCode": "RS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1798408328225
+    },
+    {
+      "hash": "6c7962770207",
+      "title": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+      "summary": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+      "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+      "source": "France24 English",
+      "countryCode": "RS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1798408324280
+    },
+    {
+      "hash": "f39a0df06b18",
+      "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+      "summary": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+      "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+      "source": "France24 English",
+      "countryCode": "RS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1798408321187
+    },
+    {
+      "hash": "adffb8e850c4",
+      "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+      "summary": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+      "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+      "source": "France24 English",
+      "countryCode": "UA",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408316396
+    },
+    {
+      "hash": "25ff3a09e824",
+      "title": "At least 21 die in stampede before rapper&apos;s concert, say authorities",
+      "summary": "At least 21 die in stampede before rapper&apos;s concert, say authorities",
+      "link": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
+      "source": "Sky News",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408312854
+    },
+    {
+      "hash": "a97bfece1f73",
+      "title": "More than 50 people killed in three crushes in Nigeria",
+      "summary": "More than 50 people killed in three crushes in Nigeria",
+      "link": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+      "source": "Sky News",
+      "countryCode": "NG",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408306235
+    },
+    {
+      "hash": "eed49889dbd2",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC World",
+      "countryCode": "RS",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1798408302584
+    },
+    {
+      "hash": "0c54c59162f2",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "summary": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC World",
+      "countryCode": "IL",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408297869
+    },
+    {
+      "hash": "f12d3c83c01f",
+      "title": "بطولة «الملوك الستة»: موزيتي يفجر المفاجأة ويقصي ميدفيديف",
+      "summary": "بطولة «الملوك الستة»: موزيتي يفجر المفاجأة ويقصي ميدفيديف",
+      "link": "https://aawsat.com/node/5357516",
+      "source": "الشرق الأوسط",
+      "countryCode": null,
+      "category": "sports",
+      "sentiment": "positive",
+      "mood": "joy",
+      "impact": 35,
+      "timestamp": 1798408293136
+    },
+    {
+      "hash": "0c087a2696a4",
+      "title": "«الدوري المصري»: بيراميدز «يحلّق» بالقمة بهدف ناصر ماهر في الزمالك",
+      "summary": "«الدوري المصري»: بيراميدز «يحلّق» بالقمة بهدف ناصر ماهر في الزمالك",
+      "link": "https://aawsat.com/node/5357517",
+      "source": "الشرق الأوسط",
+      "countryCode": "EG",
+      "category": "sports",
+      "sentiment": "positive",
+      "mood": "joy",
+      "impact": 35,
+      "timestamp": 1798408288417
+    },
+    {
+      "hash": "56dec9a31ad0",
+      "title": "طارمي لـ«الشرق الأوسط»: قوة الأندية السعودية تصعّب اللقب الآسيوي",
+      "summary": "طارمي لـ«الشرق الأوسط»: قوة الأندية السعودية تصعّب اللقب الآسيوي",
+      "link": "https://aawsat.com/node/5357518",
+      "source": "الشرق الأوسط",
+      "countryCode": "SA",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408284367
+    },
+    {
+      "hash": "221feca5801c",
+      "title": "الكاميرون.. 21 قتيلًا على الأقل في تدافع قبيل حفل لمغني راب فرنسي",
+      "summary": "الكاميرون.. 21 قتيلًا على الأقل في تدافع قبيل حفل لمغني راب فرنسي",
+      "link": "https://arabic.euronews.com/2026/12/27/at-least-nine-people-were-killed-in-a-crowd-crush-outside-a-stadium-ahead-of-a-concert-in",
+      "source": "Euronews عربي",
+      "countryCode": "CM",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408280665
+    },
+    {
+      "hash": "d7a5ffc882bd",
+      "title": "السودان يصنّف إثيوبيا \"دولة معتدية\" وأديس أبابا توجّه اتهامات للجيش السوداني في رسالة إلى مجلس الأمن",
+      "summary": "السودان يصنّف إثيوبيا \"دولة معتدية\" وأديس أبابا توجّه اتهامات للجيش السوداني في رسالة إلى مجلس الأمن",
+      "link": "https://arabic.euronews.com/2026/12/27/sudan-designates-ethiopia-an-aggressor-state-while-addis-ababa-accuses-the-sudanese-arm",
+      "source": "Euronews عربي",
+      "countryCode": "ET",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408267928
+    },
+    {
+      "hash": "126791d07ca8",
+      "title": "تقرير يكشف كواليس الحرب على إيران.. كيف أربك استعجال ترامب ونتنياهو حسابات الجيش الأميركي؟",
+      "summary": "تقرير يكشف كواليس الحرب على إيران.. كيف أربك استعجال ترامب ونتنياهو حسابات الجيش الأميركي؟",
+      "link": "https://arabic.euronews.com/2026/12/27/report-reveals-the-behind-the-scenes-details-of-the-war-on-iran-how-did-trump-and-netanya",
+      "source": "Euronews عربي",
+      "countryCode": "IR",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798408261446
+    },
+    {
+      "hash": "dde281f982a1",
+      "title": "لبنان.. احتجاجات عنيفة لأنصار حزب الله قرب مقر الحكومة  احتجاجات متجددة عقب مقتل رئيس أركان حزب الله بغارة إسرائيلية، وسط توتر داخلي مستمر منذ أسابيع على خلفية قضية متفجرات ضهر البيدر.",
+      "summary": "لبنان.. احتجاجات عنيفة لأنصار حزب الله قرب مقر الحكومة  احتجاجات متجددة عقب مقتل رئيس أركان حزب الله بغارة إسرائيلية، وسط توتر داخلي مستمر منذ أسابيع على خلفية قضية متفجرات ضهر البيدر.",
+      "link": "https://alhurra.com/64587",
+      "source": "الحرة",
+      "countryCode": "IL",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798408257596
+    },
+    {
+      "hash": "4d5dfe09642e",
+      "title": "حرية الإعلام في سوريا.. واقع يتغير وقانون لم يولد بعد  بعد عامين على سقوط نظام الأسد، يتمتع الصحفيون السوريون بهامش أوسع من الحرية، لكن استمرار العمل بقوانين النظام السابق وظهور أشكال جديدة من الضغوط يثيران تساؤلات بشأن مستقبل هذه المكاسب.",
+      "summary": "حرية الإعلام في سوريا.. واقع يتغير وقانون لم يولد بعد  بعد عامين على سقوط نظام الأسد، يتمتع الصحفيون السوريون بهامش أوسع من الحرية، لكن استمرار العمل بقوانين النظام السابق وظهور أشكال جديدة من الضغوط يثيران تساؤلات بشأن مستقبل هذه المكاسب.",
+      "link": "https://alhurra.com/64582",
+      "source": "الحرة",
+      "countryCode": "SY",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408253484
+    },
+    {
+      "hash": "a32fe4f11b3a",
+      "title": "مصرع طفلة إثر سقوطها من لعبة ملاهِ في فرنسا",
+      "summary": "مصرع طفلة إثر سقوطها من لعبة ملاهِ في فرنسا",
+      "link": "https://www.skynewsarabia.com/varieties/1914017-%D9%85%D8%B5%D8%B1%D8%B9-%D8%B7%D9%81%D9%84%D8%A9-%D8%A5%D8%AB%D8%B1-%D8%B3%D9%82%D9%88%D8%B7%D9%87%D8%A7-%D9%84%D8%B9%D8%A8%D8%A9-%D9%85%D9%84%D8%A7%D9%87-%D9%81%D8%B1%D9%86%D8%B3%D8%A7",
+      "source": "Sky News عربية",
+      "countryCode": "EG",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408249103
+    },
+    {
+      "hash": "8bcb5a160e39",
+      "title": "ترامب عن اغتيال قيادي حزب الله: أعجبتني الضربة ووافقت عليها",
+      "summary": "ترامب عن اغتيال قيادي حزب الله: أعجبتني الضربة ووافقت عليها",
+      "link": "https://www.skynewsarabia.com/middle-east/1914019-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A3%D8%B9%D8%AC%D8%A8%D8%AA%D9%86%D9%8A-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A9-%D9%88%D9%88%D8%A7%D9%81%D9%82%D8%AA-%D8%B9%D9%84%D9%8A%D9%87%D8%A7",
+      "source": "Sky News عربية",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408245703
+    },
+    {
+      "hash": "f1a2b490d519",
+      "title": "أرسنال يتعثر ومانشستر يونايتد يغادر مراكز الهبوط",
+      "summary": "أرسنال يتعثر ومانشستر يونايتد يغادر مراكز الهبوط",
+      "link": "https://www.skynewsarabia.com/sport/1914021-%D8%A3%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%8A%D8%AA%D8%B9%D8%AB%D8%B1-%D9%88%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D9%84%D9%87%D8%A8%D9%88%D8%B7",
+      "source": "Sky News عربية",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408242208
+    },
+    {
+      "hash": "039ed9c7e071",
+      "title": "السودان يصنف إثيوبيا \"دولة معتدية\" وآلاف السكان يفرون مع اشتداد المعارك قرب الحدود",
+      "summary": "السودان يصنف إثيوبيا \"دولة معتدية\" وآلاف السكان يفرون مع اشتداد المعارك قرب الحدود",
+      "link": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261227-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%AF%D9%82%D9%84%D9%88-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%AD%D9%85%D9%8A%D8%AF%D8%AA%D9%8A-%D9%86%D8%B2%D9%88%D8%AD-%D8%A7%D9%84%D8%B3%D9%83%D8%A7%D9%86-%D9%81%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%B1%D9%87%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF",
+      "source": "France24 عربي",
+      "countryCode": "ET",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798408237741
+    },
+    {
+      "hash": "0b1c89a05683",
+      "title": "السودان يتهم إثيوبيا بالاعتداء ودول عربية وإسلامية تحذر من تصعيد خطير",
+      "summary": "السودان يتهم إثيوبيا بالاعتداء ودول عربية وإسلامية تحذر من تصعيد خطير",
+      "link": "https://www.dw.com/ar/السودان-يتهم-إثيوبيا-بالاعتداء-ودول-عربية-وإسلامية-تحذر-من-تصعيد-خطير/a-80301717?maca=ara-rss-ar-all-1125-rdf",
+      "source": "DW عربية",
+      "countryCode": "ET",
+      "category": "positive",
+      "sentiment": "positive",
+      "mood": "hope",
+      "impact": 75,
+      "timestamp": 1798408233940
+    },
+    {
+      "hash": "eff8ae95a346",
+      "title": "\"كوبا التالية\".. سفن حربية أمريكية تثير مخاوف من هجوم وشيك",
+      "summary": "\"كوبا التالية\".. سفن حربية أمريكية تثير مخاوف من هجوم وشيك",
+      "link": "https://www.dw.com/ar/كوبا-التالية-سفن-حربية-أمريكية-تثير-مخاوف-من-هجوم-وشيك/a-80302297?maca=ara-rss-ar-all-1125-rdf",
+      "source": "DW عربية",
+      "countryCode": null,
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798408229398
+    },
+    {
+      "hash": "4f087a66d8c7",
+      "title": "الحوثيون يعلنون مسؤوليتهم عن هجوم في جدّة",
+      "summary": "الحوثيون يعلنون مسؤوليتهم عن هجوم في جدّة",
+      "link": "https://www.bbc.com/arabic/articles/cw233np150vmo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC عربي",
+      "countryCode": null,
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798408225014
+    },
     {
       "hash": "6ec3d7fb79b9",
       "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
