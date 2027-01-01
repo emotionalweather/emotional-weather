@@ -1,83 +1,137 @@
 {
-  "updated_at": "2026-12-31T19:30:26.102Z",
-  "total": 320,
+  "updated_at": "2027-01-01T01:11:21.236Z",
+  "total": 316,
   "new_count": 40,
   "ai_success": 0,
   "ai_fallback": 40,
   "global": {
     "score": 42,
-    "totalArticles": 320,
+    "totalArticles": 316,
     "categories": {
-      "war": 57,
-      "politics": 208,
+      "politics": 200,
+      "positive": 6,
+      "disaster": 20,
+      "war": 55,
       "culture": 13,
-      "disaster": 14,
       "health": 1,
       "crisis": 6,
-      "positive": 6,
       "sports": 8,
       "economy": 7
     }
   },
   "countries": {
-    "IR": {
-      "score": 8,
-      "articleCount": 16,
+    "IN": {
+      "score": 58,
+      "articleCount": 4,
       "categories": {
-        "war": 7,
-        "politics": 8,
-        "positive": 1
+        "politics": 3,
+        "culture": 1
       }
     },
-    "UA": {
+    "GR": {
+      "score": 50,
+      "articleCount": 1,
+      "categories": {
+        "politics": 1
+      }
+    },
+    "DE": {
+      "score": 50,
+      "articleCount": 7,
+      "categories": {
+        "politics": 6,
+        "war": 1
+      }
+    },
+    "IL": {
+      "score": 3,
+      "articleCount": 15,
+      "categories": {
+        "war": 6,
+        "politics": 9
+      }
+    },
+    "US": {
       "score": 29,
       "articleCount": 19,
       "categories": {
-        "politics": 5,
-        "disaster": 7,
-        "culture": 1,
-        "war": 6
+        "politics": 13,
+        "war": 2,
+        "positive": 2,
+        "economy": 2
       }
     },
     "FR": {
-      "score": 55,
-      "articleCount": 13,
+      "score": 53,
+      "articleCount": 14,
       "categories": {
+        "politics": 10,
         "culture": 3,
-        "politics": 9,
         "war": 1
       }
     },
     "IT": {
-      "score": 63,
-      "articleCount": 3,
+      "score": 58,
+      "articleCount": 4,
       "categories": {
-        "culture": 1,
-        "politics": 2
+        "politics": 3,
+        "culture": 1
       }
     },
-    "IN": {
-      "score": 64,
-      "articleCount": 3,
+    "PK": {
+      "score": 50,
+      "articleCount": 1,
       "categories": {
-        "culture": 1,
-        "politics": 2
+        "politics": 1
       }
     },
-    "IL": {
-      "score": 16,
-      "articleCount": 13,
+    "UA": {
+      "score": 26,
+      "articleCount": 20,
       "categories": {
-        "war": 4,
-        "politics": 9
+        "disaster": 9,
+        "politics": 4,
+        "culture": 1,
+        "war": 6
+      }
+    },
+    "CA": {
+      "score": 0,
+      "articleCount": 1,
+      "categories": {
+        "war": 1
+      }
+    },
+    "KR": {
+      "score": 50,
+      "articleCount": 3,
+      "categories": {
+        "politics": 3
+      }
+    },
+    "SA": {
+      "score": 11,
+      "articleCount": 7,
+      "categories": {
+        "war": 3,
+        "economy": 1,
+        "politics": 3
+      }
+    },
+    "IR": {
+      "score": 5,
+      "articleCount": 15,
+      "categories": {
+        "war": 8,
+        "politics": 7
       }
     },
     "LB": {
       "score": 53,
-      "articleCount": 9,
+      "articleCount": 8,
       "categories": {
         "crisis": 1,
-        "politics": 5,
+        "politics": 4,
         "positive": 2,
         "economy": 1
       }
@@ -91,18 +145,9 @@
     },
     "PS": {
       "score": 50,
-      "articleCount": 2,
+      "articleCount": 1,
       "categories": {
-        "politics": 1,
-        "war": 1
-      }
-    },
-    "DE": {
-      "score": 50,
-      "articleCount": 6,
-      "categories": {
-        "politics": 5,
-        "war": 1
+        "politics": 1
       }
     },
     "BG": {
@@ -121,15 +166,6 @@
         "politics": 1
       }
     },
-    "SA": {
-      "score": 24,
-      "articleCount": 7,
-      "categories": {
-        "economy": 1,
-        "war": 2,
-        "politics": 4
-      }
-    },
     "TR": {
       "score": 20,
       "articleCount": 2,
@@ -138,21 +174,11 @@
         "culture": 1
       }
     },
-    "US": {
-      "score": 41,
-      "articleCount": 20,
-      "categories": {
-        "politics": 12,
-        "war": 4,
-        "positive": 2,
-        "economy": 2
-      }
-    },
     "IQ": {
       "score": 50,
-      "articleCount": 8,
+      "articleCount": 6,
       "categories": {
-        "politics": 8
+        "politics": 6
       }
     },
     "TH": {
@@ -204,13 +230,6 @@
         "politics": 2
       }
     },
-    "KR": {
-      "score": 50,
-      "articleCount": 2,
-      "categories": {
-        "politics": 2
-      }
-    },
     "EG": {
       "score": 50,
       "articleCount": 1,
@@ -220,28 +239,534 @@
     },
     "SY": {
       "score": 50,
-      "articleCount": 4,
+      "articleCount": 3,
       "categories": {
-        "politics": 3,
+        "politics": 2,
         "war": 1
-      }
-    },
-    "AE": {
-      "score": 80,
-      "articleCount": 1,
-      "categories": {
-        "positive": 1
-      }
-    },
-    "VE": {
-      "score": 80,
-      "articleCount": 1,
-      "categories": {
-        "culture": 1
       }
     }
   },
   "articles": [
+    {
+      "hash": "956bdc2cf497",
+      "title": "Rio de Janeiro prepares to welcome 2027 with millions on Copacabana beach",
+      "summary": "Rio de Janeiro prepares to welcome 2027 with millions on Copacabana beach",
+      "link": "<![CDATA[https://en.mercopress.com/2026/12/31/rio-de-janeiro-prepares-to-welcome-2027-with-millions-on-copacabana-beach?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss]]>",
+      "source": "MercoPress",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765880234
+    },
+    {
+      "hash": "309a7ea0b3bb",
+      "title": "Happy New Year to all our readers!",
+      "summary": "Happy New Year to all our readers!",
+      "link": "<![CDATA[https://en.mercopress.com/2026/12/31/happy-new-year-to-all-our-readers?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss]]>",
+      "source": "MercoPress",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765876842
+    },
+    {
+      "hash": "ebbd6a5d0c02",
+      "title": "Canadian bishop in U.K. offers Ukrainian refugees taste of home and peace",
+      "summary": "Canadian bishop in U.K. offers Ukrainian refugees taste of home and peace",
+      "link": "https://www.cbc.ca/news/world/canadian-ukrainian-bishop-in-london-uk-new-years-9.7478018?cmp=rss",
+      "source": "CBC Canada",
+      "countryCode": null,
+      "category": "positive",
+      "sentiment": "positive",
+      "mood": "hope",
+      "impact": 75,
+      "timestamp": 1798765870702
+    },
+    {
+      "hash": "06436aeb63a6",
+      "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+      "summary": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+      "link": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+      "source": "CBC Canada",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765867330
+    },
+    {
+      "hash": "61a539fec45b",
+      "title": "World welcomes 2027 with fireworks and celebration",
+      "summary": "World welcomes 2027 with fireworks and celebration",
+      "link": "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548?cmp=rss",
+      "source": "CBC Canada",
+      "countryCode": null,
+      "category": "disaster",
+      "sentiment": "negative",
+      "mood": "sad",
+      "impact": 80,
+      "timestamp": 1798765863057
+    },
+    {
+      "hash": "f7f363c86889",
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "summary": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "source": "NPR World",
+      "countryCode": "IN",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1798765859631
+    },
+    {
+      "hash": "bc4574dfb953",
+      "title": "California storm disrupts New Year&apos;s plans. And, missed chances to investigate Epstein",
+      "summary": "California storm disrupts New Year&apos;s plans. And, missed chances to investigate Epstein",
+      "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+      "source": "NPR World",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765856305
+    },
+    {
+      "hash": "ccee5d9b8f85",
+      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "summary": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "source": "NPR World",
+      "countryCode": "GR",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765852584
+    },
+    {
+      "hash": "2ad4b4a34db0",
+      "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+      "summary": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+      "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
+      "source": "NY Times",
+      "countryCode": "DE",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765849184
+    },
+    {
+      "hash": "7058036b8a48",
+      "title": "Greece orders ministers to stay silent in Israeli spyware trial",
+      "summary": "Greece orders ministers to stay silent in Israeli spyware trial",
+      "link": "<![CDATA[https://rt-english.com/news/650874-greece-ministers-israeli-spyware-trial/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
+      "source": "RT",
+      "countryCode": "IL",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798765844978
+    },
+    {
+      "hash": "443bdad4d1aa",
+      "title": "US gifts American troops stolen Iranian crypto",
+      "summary": "US gifts American troops stolen Iranian crypto",
+      "link": "<![CDATA[https://rt-english.com/news/650876-us-troops-gift-iranian-crypto/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
+      "source": "RT",
+      "countryCode": "US",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765841232
+    },
+    {
+      "hash": "a9d6171b5e1e",
+      "title": "Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes",
+      "summary": "Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes",
+      "link": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html",
+      "source": "El País",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765837937
+    },
+    {
+      "hash": "169110743042",
+      "title": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+      "summary": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+      "link": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html",
+      "source": "El País",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765834682
+    },
+    {
+      "hash": "ae96e99919c7",
+      "title": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation",
+      "summary": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html",
+      "source": "Le Monde",
+      "countryCode": "FR",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765831157
+    },
+    {
+      "hash": "46cd1eafd270",
+      "title": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+      "summary": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+      "link": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+      "source": "Le Monde",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765827956
+    },
+    {
+      "hash": "ff11cc91e033",
+      "title": "Italy's Perijove Covid variant more frequent than seasonal flu, data show",
+      "summary": "Italy's Perijove Covid variant more frequent than seasonal flu, data show",
+      "link": "https://www.euronews.com/2026/12/31/italys-perijove-covid-variant-more-frequent-than-seasonal-flu-data-show",
+      "source": "Euronews English",
+      "countryCode": "IT",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765824035
+    },
+    {
+      "hash": "9442b10dce27",
+      "title": "Hong Kong rings in 2027 with its longest-ever fireworks show",
+      "summary": "Hong Kong rings in 2027 with its longest-ever fireworks show",
+      "link": "https://www.euronews.com/video/2026/12/31/hong-kong-welcomes-2027-with-its-largest-ever-fireworks-show",
+      "source": "Euronews English",
+      "countryCode": null,
+      "category": "disaster",
+      "sentiment": "negative",
+      "mood": "sad",
+      "impact": 80,
+      "timestamp": 1798765820962
+    },
+    {
+      "hash": "6eb86be27578",
+      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+      "summary": "Pakistan: Dozens killed as Baloch rebels target army post",
+      "link": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
+      "source": "DW English",
+      "countryCode": "PK",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765816565
+    },
+    {
+      "hash": "29345e785d57",
+      "title": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
+      "summary": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
+      "link": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana",
+      "source": "France24 English",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765813374
+    },
+    {
+      "hash": "27db8efca4ee",
+      "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+      "summary": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+      "link": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+      "source": "France24 English",
+      "countryCode": "UA",
+      "category": "disaster",
+      "sentiment": "negative",
+      "mood": "sad",
+      "impact": 80,
+      "timestamp": 1798765805415
+    },
+    {
+      "hash": "3df2ba941bef",
+      "title": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
+      "summary": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
+      "link": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+      "source": "Sky News",
+      "countryCode": "UA",
+      "category": "disaster",
+      "sentiment": "negative",
+      "mood": "sad",
+      "impact": 80,
+      "timestamp": 1798765801723
+    },
+    {
+      "hash": "b7a8820f6e4e",
+      "title": "Trump &apos;briefed that Cuban drones could target his Florida estate&apos;",
+      "summary": "Trump &apos;briefed that Cuban drones could target his Florida estate&apos;",
+      "link": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984",
+      "source": "Sky News",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765798530
+    },
+    {
+      "hash": "54db75227a27",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC World",
+      "countryCode": "US",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765795660
+    },
+    {
+      "hash": "1a77b0b8dcd4",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary": "'The toughest year for Cubans' - BBC reports from Havana",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC World",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765792245
+    },
+    {
+      "hash": "41583a9146b0",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC World",
+      "countryCode": "CA",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798765786540
+    },
+    {
+      "hash": "6fa1e9330c5a",
+      "title": "زعيم كوريا الشمالية يزور مصنع ذخيرة متطور",
+      "summary": "زعيم كوريا الشمالية يزور مصنع ذخيرة متطور",
+      "link": "https://aawsat.com/node/5359079",
+      "source": "الشرق الأوسط",
+      "countryCode": "KR",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765783138
+    },
+    {
+      "hash": "f467e1054b16",
+      "title": "هيئة بحرية بريطانية: ناقلة أبلغت عن انفجار قبالة صحار بعمان",
+      "summary": "هيئة بحرية بريطانية: ناقلة أبلغت عن انفجار قبالة صحار بعمان",
+      "link": "https://aawsat.com/node/5359082",
+      "source": "الشرق الأوسط",
+      "countryCode": null,
+      "category": "disaster",
+      "sentiment": "negative",
+      "mood": "sad",
+      "impact": 80,
+      "timestamp": 1798765779656
+    },
+    {
+      "hash": "1bd79041488c",
+      "title": "رائد الأنثروبولوجيا العربي سعد الصويان يترجّل",
+      "summary": "رائد الأنثروبولوجيا العربي سعد الصويان يترجّل",
+      "link": "https://aawsat.com/node/5359083",
+      "source": "الشرق الأوسط",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765776408
+    },
+    {
+      "hash": "b22a77c74b2f",
+      "title": "تجارة السماء.. ملايين الدولارات تغير مساراتها فوق الشرق الأوسط  من سوريا والأردن إلى السعودية، أعادت الحرب مع إيران توزيع حركة العبور الجوي وعائداتها، فيما يكافح العراق وإيران لاستعادة مكانتهما في شبكة الملاحة الدولية.",
+      "summary": "تجارة السماء.. ملايين الدولارات تغير مساراتها فوق الشرق الأوسط  من سوريا والأردن إلى السعودية، أعادت الحرب مع إيران توزيع حركة العبور الجوي وعائداتها، فيما يكافح العراق وإيران لاستعادة مكانتهما في شبكة الملاحة الدولية.",
+      "link": "https://alhurra.com/65644",
+      "source": "الحرة",
+      "countryCode": "SA",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798765772582
+    },
+    {
+      "hash": "d879f4e4720e",
+      "title": "احتمالات عودة الحرب مع إيران.. ماذا بعد اجتماع مارالاغو؟  خيارات عسكرية على طاولة ترامب، وتهديدات إيرانية بتوسيع رقعة المواجهة، وسط تعثر المساعي الدبلوماسية لخفض التصعيد.",
+      "summary": "احتمالات عودة الحرب مع إيران.. ماذا بعد اجتماع مارالاغو؟  خيارات عسكرية على طاولة ترامب، وتهديدات إيرانية بتوسيع رقعة المواجهة، وسط تعثر المساعي الدبلوماسية لخفض التصعيد.",
+      "link": "https://alhurra.com/65927",
+      "source": "الحرة",
+      "countryCode": "IR",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798765768747
+    },
+    {
+      "hash": "f9e009be4cb4",
+      "title": "ترامب: إسرائيل أبلغتنا بهجوم كوبي محتمل على فلوريدا",
+      "summary": "ترامب: إسرائيل أبلغتنا بهجوم كوبي محتمل على فلوريدا",
+      "link": "https://www.skynewsarabia.com/world/1914968-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A3%D8%A8%D9%84%D8%BA%D8%AA%D9%86%D8%A7-%D8%A8%D9%87%D8%AC%D9%88%D9%85-%D9%83%D9%88%D8%A8%D9%8A-%D9%85%D8%AD%D8%AA%D9%85%D9%84-%D9%81%D9%84%D9%88%D8%B1%D9%8A%D8%AF%D8%A7",
+      "source": "Sky News عربية",
+      "countryCode": "IL",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798765765828
+    },
+    {
+      "hash": "a6589ff0312b",
+      "title": "أصالة: أقدم أعتذاري \"حتى ولو لم أقترف ذنبا\"",
+      "summary": "أصالة: أقدم أعتذاري \"حتى ولو لم أقترف ذنبا\"",
+      "link": "https://www.skynewsarabia.com/varieties/1914970-%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D8%A3%D9%82%D8%AF%D9%85-%D8%A3%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1%D9%8A-%D8%AD%D8%AA%D9%89-%D9%88%D9%84%D9%88-%D8%A3%D9%82%D8%AA%D8%B1%D9%81-%D8%B0%D9%86%D8%A8%D8%A7",
+      "source": "Sky News عربية",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765762322
+    },
+    {
+      "hash": "b76cef4625b4",
+      "title": "هيئة بريطانية: ناقلة أبلغت عن انفجار قبالة صحار بسلطنة عمان",
+      "summary": "هيئة بريطانية: ناقلة أبلغت عن انفجار قبالة صحار بسلطنة عمان",
+      "link": "https://www.skynewsarabia.com/world/1914972-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%A3%D8%A8%D9%84%D8%BA%D8%AA-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B5%D8%AD%D8%A7%D8%B1-%D8%A8%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86",
+      "source": "Sky News عربية",
+      "countryCode": null,
+      "category": "disaster",
+      "sentiment": "negative",
+      "mood": "sad",
+      "impact": 80,
+      "timestamp": 1798765759018
+    },
+    {
+      "hash": "a1147d7491e2",
+      "title": "ماكرون يوجه آخر خطاب له بمناسبة رأس السنة كرئيس لفرنسا ويؤكد التزامه بحماية الانتخابات المقبلة",
+      "summary": "ماكرون يوجه آخر خطاب له بمناسبة رأس السنة كرئيس لفرنسا ويؤكد التزامه بحماية الانتخابات المقبلة",
+      "link": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20261231-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D8%A2%D8%AE%D8%B1-%D8%AE%D8%B7%D8%A7%D8%A8-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%81%D8%B1%D9%86%D8%B3%D8%A7",
+      "source": "France24 عربي",
+      "countryCode": "FR",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 30,
+      "timestamp": 1798765755067
+    },
+    {
+      "hash": "af03f4c07415",
+      "title": "طهران تؤكد استعدادها للحرب إذا استأنفت واشنطن عملياتها والتحالف يعلن إزالة ألغام بحرية نشرها الحوثيون",
+      "summary": "طهران تؤكد استعدادها للحرب إذا استأنفت واشنطن عملياتها والتحالف يعلن إزالة ألغام بحرية نشرها الحوثيون",
+      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261231-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%A3%D9%83%D9%8A%D8%AF-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF-%D8%AD%D8%B1%D8%A8-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A5%D8%B2%D8%A7%D9%84%D8%A9-%D8%A3%D9%84%D8%BA%D8%A7%D9%85-%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "source": "France24 عربي",
+      "countryCode": "US",
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798765751395
+    },
+    {
+      "hash": "51484066c5a2",
+      "title": "الأمم المتحدة: نحو 4400 شخص ضحايا على مسارات الهجرة البحرية عام 2026",
+      "summary": "الأمم المتحدة: نحو 4400 شخص ضحايا على مسارات الهجرة البحرية عام 2026",
+      "link": "https://www.dw.com/ar/الأمم-المتحدة-نحو-4400-شخص-ضحايا-على-مسارات-الهجرة-البحرية-عام-2026/a-80327814?maca=ara-rss-ar-all-1125-rdf",
+      "source": "DW عربية",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765748130
+    },
+    {
+      "hash": "24a1e57345ae",
+      "title": "صيحات \"الله أكبر\" داخل كنيستين تثير الذعر في ستراسبورغ الفرنسية",
+      "summary": "صيحات \"الله أكبر\" داخل كنيستين تثير الذعر في ستراسبورغ الفرنسية",
+      "link": "https://www.dw.com/ar/صيحات-الله-أكبر-داخل-كنيستين-تثير-الذعر-في-ستراسبورغ-الفرنسية/a-80327969?maca=ara-rss-ar-all-1125-rdf",
+      "source": "DW عربية",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765744588
+    },
+    {
+      "hash": "44a853955278",
+      "title": "ألمانيا تستقبل عام 2027 وسط احتفالات صاخبة واستنفار أمني واسع",
+      "summary": "ألمانيا تستقبل عام 2027 وسط احتفالات صاخبة واستنفار أمني واسع",
+      "link": "https://www.dw.com/ar/ألمانيا-تستقبل-عام-2027-وسط-احتفالات-صاخبة-واستنفار-أمني-واسع/live-80324169?maca=ara-rss-ar-all-1125-rdf",
+      "source": "DW عربية",
+      "countryCode": "DE",
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765741237
+    },
+    {
+      "hash": "c7f245a498b0",
+      "title": "ليبرمان يضع مهلة أمام مجلس السلام لنزع سلاح حماس، أو \"التدخل عسكرياً\"",
+      "summary": "ليبرمان يضع مهلة أمام مجلس السلام لنزع سلاح حماس، أو \"التدخل عسكرياً\"",
+      "link": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC عربي",
+      "countryCode": null,
+      "category": "war",
+      "sentiment": "very_negative",
+      "mood": "angry",
+      "impact": 90,
+      "timestamp": 1798765737505
+    },
+    {
+      "hash": "6137bb3dd650",
+      "title": "أوروبا والشرق الأوسط وإفريقيا تستقبل عام 2027، وتواصل احتفالات العام الجديد في جميع أنحاء العالم",
+      "summary": "أوروبا والشرق الأوسط وإفريقيا تستقبل عام 2027، وتواصل احتفالات العام الجديد في جميع أنحاء العالم",
+      "link": "https://www.bbc.com/arabic/articles/cxr55d9zq71yo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC عربي",
+      "countryCode": null,
+      "category": "politics",
+      "sentiment": "neutral",
+      "mood": "neutral",
+      "impact": 25,
+      "timestamp": 1798765732862
+    },
     {
       "hash": "c862a2eaba62",
       "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
@@ -3829,578 +4354,6 @@
       "mood": "neutral",
       "impact": 25,
       "timestamp": 1798592933204
-    },
-    {
-      "hash": "54fdd25ed297",
-      "title": "ليفركوزن: مقتل 4 عقب انفجار بمبنى سكني والاشتباه بعمل متعمد",
-      "summary": "ليفركوزن: مقتل 4 عقب انفجار بمبنى سكني والاشتباه بعمل متعمد",
-      "link": "https://www.dw.com/ar/ليفركوزن-مقتل-4-عقب-انفجار-بمبنى-سكني-والاشتباه-بعمل-متعمد/a-80317631?maca=ara-rss-ar-all-1125-rdf",
-      "source": "DW عربية",
-      "countryCode": null,
-      "category": "war",
-      "sentiment": "very_negative",
-      "mood": "angry",
-      "impact": 90,
-      "timestamp": 1798592928222
-    },
-    {
-      "hash": "c30f85595282",
-      "title": "46.8 مليون مشاهد لمسلسل \"هاري بوتر\" في إنجاز قياسي جديد",
-      "summary": "46.8 مليون مشاهد لمسلسل \"هاري بوتر\" في إنجاز قياسي جديد",
-      "link": "https://www.bbc.com/arabic/articles/cv9881926lj1o?at_medium=RSS&amp;at_campaign=rss",
-      "source": "BBC عربي",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798592924704
-    },
-    {
-      "hash": "2f1a1fec9f36",
-      "title": "واشنطن تقول إنها لن تسمح بأن تتحول كوبا إلى \"حوثيي الكاريبي\"، وهافانا تنفي امتلاك أسلحة هجومية",
-      "summary": "واشنطن تقول إنها لن تسمح بأن تتحول كوبا إلى \"حوثيي الكاريبي\"، وهافانا تنفي امتلاك أسلحة هجومية",
-      "link": "https://www.bbc.com/arabic/articles/ckeddl1jen8qo?at_medium=RSS&amp;at_campaign=rss",
-      "source": "BBC عربي",
-      "countryCode": "US",
-      "category": "war",
-      "sentiment": "very_negative",
-      "mood": "angry",
-      "impact": 90,
-      "timestamp": 1798592920047
-    },
-    {
-      "hash": "a22a9093f197",
-      "title": "ترامب يقول إن الانقسام بين الجمهوريين والديمقراطيين يدفع إيران إلى \"المماطلة\" في التوصل لاتفاق",
-      "summary": "ترامب يقول إن الانقسام بين الجمهوريين والديمقراطيين يدفع إيران إلى \"المماطلة\" في التوصل لاتفاق",
-      "link": "https://www.bbc.com/arabic/articles/c3n00jz2z5xko?at_medium=RSS&amp;at_campaign=rss",
-      "source": "BBC عربي",
-      "countryCode": "IR",
-      "category": "positive",
-      "sentiment": "positive",
-      "mood": "hope",
-      "impact": 75,
-      "timestamp": 1798592916901
-    },
-    {
-      "hash": "21c1b040f26f",
-      "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
-      "summary": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
-      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-      "source": "NY Times",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573523833
-    },
-    {
-      "hash": "561e2710083d",
-      "title": "Retail spending fell in March as consumers pull back",
-      "summary": "Retail spending fell in March as consumers pull back",
-      "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
-      "source": "CNN World",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573515957
-    },
-    {
-      "hash": "fb84aa302aa8",
-      "title": "Still haven't filed your taxes? Here's what you need to know",
-      "summary": "Still haven't filed your taxes? Here's what you need to know",
-      "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
-      "source": "CNN World",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573511225
-    },
-    {
-      "hash": "26e8b3508e74",
-      "title": "Gaza war death toll hits 75,000 – health ministry",
-      "summary": "Gaza war death toll hits 75,000 – health ministry",
-      "link": "<![CDATA[https://rt-english.com/news/650785-gaza-war-death-toll/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
-      "source": "RT",
-      "countryCode": "PS",
-      "category": "war",
-      "sentiment": "very_negative",
-      "mood": "angry",
-      "impact": 90,
-      "timestamp": 1798573503343
-    },
-    {
-      "hash": "8fb4395128cd",
-      "title": "Italy to halt arms supplies to Ukraine",
-      "summary": "Italy to halt arms supplies to Ukraine",
-      "link": "<![CDATA[https://rt-english.com/news/650798-italy-halt-arms-supplies-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
-      "source": "RT",
-      "countryCode": "UA",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573494068
-    },
-    {
-      "hash": "44f51c90ad71",
-      "title": "Everything changed for Serbia in 2026. Or did it?",
-      "summary": "Everything changed for Serbia in 2026. Or did it?",
-      "link": "<![CDATA[https://rt-english.com/news/650781-serbia-2026-no-change/?utm_source=rss&utm_medium=rss&utm_campaign=RSS]]>",
-      "source": "RT",
-      "countryCode": "RS",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573489751
-    },
-    {
-      "hash": "6dc7322d7503",
-      "title": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
-      "summary": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
-      "link": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html",
-      "source": "El País",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573484160
-    },
-    {
-      "hash": "c5a2b7c50dda",
-      "title": "Abascal exige a Feijóo que su pacto esté por encima de los compromisos europeos del PP",
-      "summary": "Abascal exige a Feijóo que su pacto esté por encima de los compromisos europeos del PP",
-      "link": "https://elpais.com/espana/2026-12-29/abascal-exige-a-feijoo-que-su-pacto-este-por-encima-de-los-compromisos-europeos-del-pp.html",
-      "source": "El País",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573480679
-    },
-    {
-      "hash": "0f8836bb6b9a",
-      "title": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
-      "summary": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
-      "link": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-      "source": "El País",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573472118
-    },
-    {
-      "hash": "6d6b67b41bcb",
-      "title": "Taïwan : une petite phrase après l’autre, Donald Trump cède à la Chine sur le statut de l’île",
-      "summary": "Taïwan : une petite phrase après l’autre, Donald Trump cède à la Chine sur le statut de l’île",
-      "link": "https://www.lemonde.fr/international/article/2026/12/29/taiwan-une-petite-phrase-apres-l-autre-donald-trump-cede-a-la-chine-sur-le-statut-de-l-ile_6826272_3210.html",
-      "source": "Le Monde",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573467973
-    },
-    {
-      "hash": "0c3f53d2df57",
-      "title": "Joseph Menconi, figure du grand banditisme en Corse, a été abattu à Cannes",
-      "summary": "Joseph Menconi, figure du grand banditisme en Corse, a été abattu à Cannes",
-      "link": "https://www.lemonde.fr/societe/article/2026/12/29/joseph-menconi-figure-du-grand-banditisme-en-corse-a-ete-abattu-a-cannes_6826289_3224.html",
-      "source": "Le Monde",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573462469
-    },
-    {
-      "hash": "fb474fd80e82",
-      "title": "Bombardement américain à Cuba : « Les scènes de célébration ne représentent que le sentiment d’une minorité de la population cubano-américaine »",
-      "summary": "Bombardement américain à Cuba : « Les scènes de célébration ne représentent que le sentiment d’une minorité de la population cubano-américaine »",
-      "link": "https://www.lemonde.fr/international/article/2026/12/29/bombardement-americain-a-cuba-les-scenes-de-celebration-ne-representent-que-le-sentiment-d-une-minorite-de-la-population-cubano-americaine_6826292_3210.html",
-      "source": "Le Monde",
-      "countryCode": null,
-      "category": "war",
-      "sentiment": "very_negative",
-      "mood": "angry",
-      "impact": 90,
-      "timestamp": 1798573456194
-    },
-    {
-      "hash": "d9baa80241ce",
-      "title": "UN chief Guterres says US strikes on Cuba violated international law",
-      "summary": "UN chief Guterres says US strikes on Cuba violated international law",
-      "link": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law",
-      "source": "Euronews English",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573436898
-    },
-    {
-      "hash": "675d4be8cd63",
-      "title": "Latest news bulletin | December 29th, 2026 – Evening",
-      "summary": "Latest news bulletin | December 29th, 2026 – Evening",
-      "link": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-evening",
-      "source": "Euronews English",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573432512
-    },
-    {
-      "hash": "ebb9dfd792fc",
-      "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-      "summary": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-      "link": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
-      "source": "Euronews English",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573426107
-    },
-    {
-      "hash": "88cf694e8981",
-      "title": "What did Hasina achieve by trying to enter Bangladesh?",
-      "summary": "What did Hasina achieve by trying to enter Bangladesh?",
-      "link": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf",
-      "source": "DW English",
-      "countryCode": "BD",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573421981
-    },
-    {
-      "hash": "e810f39a978a",
-      "title": "More than just doner: 65 years of Turkish cuisine in Germany",
-      "summary": "More than just doner: 65 years of Turkish cuisine in Germany",
-      "link": "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-all-1573-rdf",
-      "source": "DW English",
-      "countryCode": "DE",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573417388
-    },
-    {
-      "hash": "ecbdc12c98ef",
-      "title": "Can Iraq&apos;s crackdown on Kataib Hezbollah help Lebanon?",
-      "summary": "Can Iraq&apos;s crackdown on Kataib Hezbollah help Lebanon?",
-      "link": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf",
-      "source": "DW English",
-      "countryCode": "LB",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573408863
-    },
-    {
-      "hash": "e3d8749ef0ce",
-      "title": "US strikes on Havana: What prompted the attack and why now?",
-      "summary": "US strikes on Havana: What prompted the attack and why now?",
-      "link": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
-      "source": "France24 English",
-      "countryCode": null,
-      "category": "war",
-      "sentiment": "very_negative",
-      "mood": "angry",
-      "impact": 90,
-      "timestamp": 1798573404488
-    },
-    {
-      "hash": "2ecbbc0cb286",
-      "title": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
-      "summary": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
-      "link": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
-      "source": "France24 English",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573397949
-    },
-    {
-      "hash": "7f9e7f9207c3",
-      "title": "In pictures: How France's youth movement sparked protests across Europe",
-      "summary": "In pictures: How France's youth movement sparked protests across Europe",
-      "link": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
-      "source": "France24 English",
-      "countryCode": "FR",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573393598
-    },
-    {
-      "hash": "86f62dec140d",
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "summary": "One dead and five injured after California Sikh temple shooting",
-      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&amp;at_campaign=rss",
-      "source": "BBC World",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573388036
-    },
-    {
-      "hash": "e9966050ecbb",
-      "title": "US strike on Havana in maps and images",
-      "summary": "US strike on Havana in maps and images",
-      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&amp;at_campaign=rss",
-      "source": "BBC World",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573379920
-    },
-    {
-      "hash": "f3122910dac0",
-      "title": "تقرير: كوبا اعتقلت معارضين عقب القصف الأميركي على هافانا",
-      "summary": "تقرير: كوبا اعتقلت معارضين عقب القصف الأميركي على هافانا",
-      "link": "https://aawsat.com/node/5358234",
-      "source": "الشرق الأوسط",
-      "countryCode": null,
-      "category": "war",
-      "sentiment": "very_negative",
-      "mood": "angry",
-      "impact": 90,
-      "timestamp": 1798573375899
-    },
-    {
-      "hash": "fa17657df008",
-      "title": "ديربي الرياض... كيف انقلبت موازين التفوق التاريخي؟",
-      "summary": "ديربي الرياض... كيف انقلبت موازين التفوق التاريخي؟",
-      "link": "https://aawsat.com/node/5358235",
-      "source": "الشرق الأوسط",
-      "countryCode": "SA",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573365988
-    },
-    {
-      "hash": "3e341e9199ef",
-      "title": "ديل بييرو يقترح تقليص عدد اللاعبين لـ10... وشمايكل يطالب بإلغاء «فار»",
-      "summary": "ديل بييرو يقترح تقليص عدد اللاعبين لـ10... وشمايكل يطالب بإلغاء «فار»",
-      "link": "https://aawsat.com/node/5358236",
-      "source": "الشرق الأوسط",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573360987
-    },
-    {
-      "hash": "5d1e2e06f60a",
-      "title": "بالصور.. الدمار الذي خلفته الضربة الأميركية في مرفأ هافانا  صور التُقطت قبل الضربات وبعدها ترصد الأضرار التي لحقت بمبانٍ ومنشآت في ميناء العاصمة الكوبية، عقب إعلان واشنطن استهداف مواقع قالت إنها مرتبطة ببرامج عسكرية",
-      "summary": "بالصور.. الدمار الذي خلفته الضربة الأميركية في مرفأ هافانا  صور التُقطت قبل الضربات وبعدها ترصد الأضرار التي لحقت بمبانٍ ومنشآت في ميناء العاصمة الكوبية، عقب إعلان واشنطن استهداف مواقع قالت إنها مرتبطة ببرامج عسكرية",
-      "link": "https://alhurra.com/65146",
-      "source": "الحرة",
-      "countryCode": "US",
-      "category": "war",
-      "sentiment": "very_negative",
-      "mood": "angry",
-      "impact": 90,
-      "timestamp": 1798573353234
-    },
-    {
-      "hash": "b3cc7cacf7c2",
-      "title": "خاص: وساطة لعقد لقاء بين الزيدي وزعيم كتائب حزب الله العراقي  مصادر لـ\"الحرة\" تؤكد موافقة الجانبين مبدئيا على عقد اللقاء، بعد أسابيع من التوتر بين الزيدي وكتائب حزب الله الموالية لإيران.",
-      "summary": "خاص: وساطة لعقد لقاء بين الزيدي وزعيم كتائب حزب الله العراقي  مصادر لـ\"الحرة\" تؤكد موافقة الجانبين مبدئيا على عقد اللقاء، بعد أسابيع من التوتر بين الزيدي وكتائب حزب الله الموالية لإيران.",
-      "link": "https://alhurra.com/65193",
-      "source": "الحرة",
-      "countryCode": "IQ",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573347593
-    },
-    {
-      "hash": "19d640e339c0",
-      "title": "آخر يومين من العام.. لماذا تزداد النوبات القلبية؟",
-      "summary": "آخر يومين من العام.. لماذا تزداد النوبات القلبية؟",
-      "link": "https://www.skynewsarabia.com/technology/1914451-%D8%A2%D8%AE%D8%B1-%D9%8A%D9%88%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B2%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%84%D8%A8%D9%8A%D8%A9",
-      "source": "Sky News عربية",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573339655
-    },
-    {
-      "hash": "1c5143c25a2e",
-      "title": "كوبا تشدد قبضتها الأمنية بعد الضربات الأميركية",
-      "summary": "كوبا تشدد قبضتها الأمنية بعد الضربات الأميركية",
-      "link": "https://www.skynewsarabia.com/world/1914456-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B4%D8%AF%D8%AF-%D9%82%D8%A8%D8%B6%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9",
-      "source": "Sky News عربية",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573334812
-    },
-    {
-      "hash": "51ec4d6ca799",
-      "title": "عبدالله بن زايد يتلقى اتصالا هاتفيا من وزير خارجية إيران",
-      "summary": "عبدالله بن زايد يتلقى اتصالا هاتفيا من وزير خارجية إيران",
-      "link": "https://www.skynewsarabia.com/middle-east/1914460-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D9%86-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%8A%D8%AA%D9%84%D9%82%D9%89-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7-%D9%87%D8%A7%D8%AA%D9%81%D9%8A%D8%A7-%D9%88%D8%B2%D9%8A%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-      "source": "Sky News عربية",
-      "countryCode": "IR",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 30,
-      "timestamp": 1798573328967
-    },
-    {
-      "hash": "2c8b38e05179",
-      "title": "ملك إسبانيا يكلّف زعيم اليمين ألبرتو فييخو بتشكيل حكومة جديدة",
-      "summary": "ملك إسبانيا يكلّف زعيم اليمين ألبرتو فييخو بتشكيل حكومة جديدة",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261229-%D9%85%D9%84%D9%83-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D9%8A%D9%83%D9%84%D9%91%D9%81-%D8%B2%D8%B9%D9%8A%D9%85-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A3%D9%84%D8%A8%D8%B1%D8%AA%D9%88-%D9%81%D9%8A%D9%8A%D8%AE%D9%88-%D8%A8%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
-      "source": "France24 عربي",
-      "countryCode": "ES",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 30,
-      "timestamp": 1798573324075
-    },
-    {
-      "hash": "12ba599881f5",
-      "title": "برنامج الطائرات المسيّرة الكوبية... مبرر واشنطن الغريب لقصف هافانا",
-      "summary": "برنامج الطائرات المسيّرة الكوبية... مبرر واشنطن الغريب لقصف هافانا",
-      "link": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261229-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D9%83%D9%88%D8%A8%D9%8A%D8%A9-%D9%85%D8%A8%D8%B1%D8%B1-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%BA%D8%B1%D9%8A%D8%A8-%D9%82%D8%B5%D9%81-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7",
-      "source": "France24 عربي",
-      "countryCode": "US",
-      "category": "war",
-      "sentiment": "very_negative",
-      "mood": "angry",
-      "impact": 90,
-      "timestamp": 1798573317361
-    },
-    {
-      "hash": "60a2b17a6e80",
-      "title": "الملك الإسباني يكلف المحافظ فييخو بتشكيل الحكومة وسط ترقب لموقف اليمين المتطرف من المشاركة فيها",
-      "summary": "الملك الإسباني يكلف المحافظ فييخو بتشكيل الحكومة وسط ترقب لموقف اليمين المتطرف من المشاركة فيها",
-      "link": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261229-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%81%D9%8A%D9%84%D9%8A%D8%A8%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3-%D8%B2%D8%B9%D9%8A%D9%85-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D9%81%D9%8A%D9%8A%D8%AE%D9%88-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D8%B1%D9%81",
-      "source": "France24 عربي",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 30,
-      "timestamp": 1798573312306
-    },
-    {
-      "hash": "8a033c8e32f8",
-      "title": "وهم الموثوقية: كيف ينخدع الذكاء الاصطناعي ويخدعك بدراسات علمية مفبركة؟",
-      "summary": "وهم الموثوقية: كيف ينخدع الذكاء الاصطناعي ويخدعك بدراسات علمية مفبركة؟",
-      "link": "https://www.dw.com/ar/وهم-الموثوقية-كيف-ينخدع-الذكاء-الاصطناعي-ويخدعك-بدراسات-علمية-مفبركة؟/a-80313325?maca=ara-rss-ar-all-1125-rdf",
-      "source": "DW عربية",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573307311
-    },
-    {
-      "hash": "0caf94209728",
-      "title": "يونيسف: تراجع التمويل الدولي يهدد حياة أكثر من مئتي مليون طفل في 2027",
-      "summary": "يونيسف: تراجع التمويل الدولي يهدد حياة أكثر من مئتي مليون طفل في 2027",
-      "link": "https://www.dw.com/ar/يونيسف-تراجع-التمويل-الدولي-يهدد-حياة-أكثر-من-مئتي-مليون-طفل-في-2027/a-80313625?maca=ara-rss-ar-all-1125-rdf",
-      "source": "DW عربية",
-      "countryCode": null,
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573301940
-    },
-    {
-      "hash": "364b0208d766",
-      "title": "قوات أوكرانية قاتلت في سوريا قبل سقوط الأسد.. ماذا نعرف؟",
-      "summary": "قوات أوكرانية قاتلت في سوريا قبل سقوط الأسد.. ماذا نعرف؟",
-      "link": "https://www.dw.com/ar/قوات-أوكرانية-قاتلت-في-سوريا-قبل-سقوط-الأسد-ماذا-نعرف؟/a-80316755?maca=ara-rss-ar-all-1125-rdf",
-      "source": "DW عربية",
-      "countryCode": "SY",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573297118
-    },
-    {
-      "hash": "a6281a55be94",
-      "title": "ما هي حركة \"النجباء\" العراقية المسلحة التي أمر الزيدي بفك ارتباط أحد ألوية الحشد الشعبي بها؟",
-      "summary": "ما هي حركة \"النجباء\" العراقية المسلحة التي أمر الزيدي بفك ارتباط أحد ألوية الحشد الشعبي بها؟",
-      "link": "https://www.bbc.com/arabic/articles/cr788ez1n96no?at_medium=RSS&amp;at_campaign=rss",
-      "source": "BBC عربي",
-      "countryCode": "IQ",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573293102
-    },
-    {
-      "hash": "26a40945d8d2",
-      "title": "معارك عنيفة في تعز، و\"أنصار الله\" يقولون إن \"غارة سعودية\" على المخا أوقعت 28 قتيلاً",
-      "summary": "معارك عنيفة في تعز، و\"أنصار الله\" يقولون إن \"غارة سعودية\" على المخا أوقعت 28 قتيلاً",
-      "link": "https://www.bbc.com/arabic/articles/c51kkj829p1ro?at_medium=RSS&amp;at_campaign=rss",
-      "source": "BBC عربي",
-      "countryCode": null,
-      "category": "war",
-      "sentiment": "very_negative",
-      "mood": "angry",
-      "impact": 90,
-      "timestamp": 1798573288739
-    },
-    {
-      "hash": "a326daf7e530",
-      "title": "مجلس الأمن يبحث الضربات على كوبا، وواشنطن تقول إن ترامب لن يسمح بتحوّلها إلى \"حوثيي الكاريبي\"",
-      "summary": "مجلس الأمن يبحث الضربات على كوبا، وواشنطن تقول إن ترامب لن يسمح بتحوّلها إلى \"حوثيي الكاريبي\"",
-      "link": "https://www.bbc.com/arabic/articles/ckeddl1jen8qo?at_medium=RSS&amp;at_campaign=rss",
-      "source": "BBC عربي",
-      "countryCode": "US",
-      "category": "politics",
-      "sentiment": "neutral",
-      "mood": "neutral",
-      "impact": 25,
-      "timestamp": 1798573278833
     }
   ]
 }
